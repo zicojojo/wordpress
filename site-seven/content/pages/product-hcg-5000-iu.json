@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/hcg-5000-iu",
+ "slug": "hcg-5000-iu",
+ "template": "single-product",
+ "title": "HCG 5000 IU",
+ "meta_description": "HCG 5000 IU is a research-grade compound studied for hormonal function models, endocrine pathway evaluation, and post-cycle support environments.",
+ "price_min": "39.99",
+ "price_max": "39.99",
+ "images": "media/hcg-5000-iu-0.jpg",
+ "collections": "anti-estrogen-post-cycle-section"
+}

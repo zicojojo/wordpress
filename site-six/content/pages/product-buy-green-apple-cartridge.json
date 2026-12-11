@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-green-apple-cartridge",
+ "slug": "buy-green-apple-cartridge",
+ "template": "single-product",
+ "title": "Buy Green Apple Cartridge",
+ "meta_description": "",
+ "price_min": "28.0",
+ "price_max": "40.0",
+ "images": "media/buy-green-apple-cartridge-0.png",
+ "collections": "vape-disposables"
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/alluvi-retatrutide-40mg-pen",
+ "slug": "alluvi-retatrutide-40mg-pen",
+ "template": "single-product",
+ "title": "Alluvi Retatrutide 40mg Pen",
+ "meta_description": "Alluvi Retatrutide 40mg Pen is a high-purity peptide compound researched for its potential effects on multi-agonist receptor pathways involved in metabolic regulation and appetite signalling. Through activity across GLP-1, GIP, and glucagon receptors, Retatrutide has become a key focus in modern metabolic research exploring energy balance, appetite control, and weight-related mechanisms.",
+ "price_min": "165.0",
+ "price_max": "165.0",
+ "images": "media/alluvi-retatrutide-40mg-pen-0.jpg, media/alluvi-retatrutide-40mg-pen-1.jpg",
+ "collections": "anniversary-sale, fatloss-weight-management"
+}

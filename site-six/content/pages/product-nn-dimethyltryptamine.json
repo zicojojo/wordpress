@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/nn-dimethyltryptamine",
+ "slug": "nn-dimethyltryptamine",
+ "template": "single-product",
+ "title": "N,N-Dimethyltryptamine",
+ "meta_description": "Revered for its profound ability to induce transformative, transcendent experiences and alter states of consciousness, N,N-Dimethyltryptamine",
+ "price_min": "70.0",
+ "price_max": "70.0",
+ "images": "media/nn-dimethyltryptamine-0.png, media/nn-dimethyltryptamine-1.png",
+ "collections": "dmt-products, vape-disposables"
+}

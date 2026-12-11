@@ -1,0 +1,38 @@
+:root {
+  --bg-primary: #0a0b0d;
+  --text-secondary: #9ca3af;
+  --bg-tertiary: #1a1d24;
+  --border-color: #242933;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, .7), 0 2px 4px -1px rgba(0, 0, 0, .7);
+  --font-display: "Outfit", sans-serif;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, .5);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, .8), 0 4px 6px -2px rgba(0, 0, 0, .8);
+  --accent-rose: #f43f5e;
+  --bg-secondary: #121418;
+  --accent-gold-hover: #d97706;
+  --text-primary: #f3f4f6;
+  --border-hover: #3b4252;
+  --accent-emerald-hover: #059669;
+  --text-muted: #6b7280;
+  --accent-gold: #f59e0b;
+  --transition-smooth: all .3s cubic-bezier(.4, 0, .2, 1);
+  --accent-emerald: #10b981;
+  --site-background: rgb(10, 11, 13);
+  --site-foreground: rgb(243, 244, 246);
+  --site-font-family: Inter, system-ui, sans-serif;
+  --site-font-size: 16px;
+  --site-line-height: 25.6px;
+  --site-heading-family: Outfit, sans-serif;
+  --scaffold-space-4: 4px;
+  --scaffold-space-8: 8px;
+  --scaffold-space-12: 12px;
+  --scaffold-space-16: 16px;
+  --scaffold-space-24: 24px;
+  --scaffold-space-32: 32px;
+  --scaffold-space-48: 48px;
+  --scaffold-space-64: 64px;
+  --scaffold-space-96: 96px;
+  --site-content-max: 1280px;
+  --site-wide-max: 1920px;
+}

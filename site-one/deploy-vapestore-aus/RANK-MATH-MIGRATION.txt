@@ -1,0 +1,30 @@
+VapeStore Rank Math migration
+
+1. Activate Rank Math and complete its setup.
+2. Upload migrate-rank-math.php to your hosting account home directory,
+   outside public_html. Do not paste it into functions.php or open it in a browser.
+3. Connect through SSH and change to the WordPress directory (public_html).
+4. Preview (no changes):
+   wp eval-file ../migrate-rank-math.php
+5. Back up the database outside the public web directory. Use a new filename:
+   wp db export ../before-rank-math-migration.sql
+6. Apply:
+   wp eval-file ../migrate-rank-math.php apply
+7. Run the preview again. Planned should be 0 for successfully migrated fields.
+8. Check Rank Math's snippet editor on a product and a product category.
+   Clear the site cache and check the rendered metadata.
+9. Remove the migration PHP file from the hosting account after verification.
+   Retain the database backup privately.
+
+The script copies stored product SEO titles and descriptions, including their
+existing wording and length. It does not rewrite, shorten or optimize them.
+Categories have no separate stored SEO overrides, so the script derives their
+first-page titles/descriptions using the previous theme rules.
+Nonempty Rank Math fields are preserved individually. Empty source fields are
+skipped. Original VapeStore fields and catalogue content are left intact.
+
+Homepage, shop, other pages/posts, social-specific fields, indexing rules,
+schema and global Rank Math settings are outside this migration's scope.
+Configure those separately in Rank Math. This is a CLI script, not a plugin.
+The script requires WooCommerce; apply also requires active Rank Math.
+Local testing used a rolled-back database transaction; production is untouched.

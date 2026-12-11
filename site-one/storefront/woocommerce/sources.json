@@ -1,0 +1,22 @@
+{
+  "woocommerceVersion": "11.3.1",
+  "sourceDirectory": "woocommerce/templates/templates/",
+  "runtimeDirectory": "templates/",
+  "sourceOverrides": {
+    "archive-product.html": "blockified/archive-product.html",
+    "single-product.html": "blockified/single-product.html",
+    "page-cart.html": "page-cart.html",
+    "page-checkout.html": "page-checkout.html",
+    "order-confirmation.html": "order-confirmation.html",
+    "product-search-results.html": "blockified/product-search-results.html"
+  },
+  "changes": [
+    "Use theme header and footer landmarks",
+    "Add site-main layout class",
+    "Map plugin font preset slugs to theme presets",
+    "Set archive grid to four columns and twelve products",
+    "Remove related-products promotional pattern",
+    "Include global footer on checkout"
+  ],
+  "orderReceivedTemplate": "order-confirmation.html"
+}

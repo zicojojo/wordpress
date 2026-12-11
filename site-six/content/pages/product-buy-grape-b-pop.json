@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-grape-b-pop",
+ "slug": "buy-grape-b-pop",
+ "template": "single-product",
+ "title": "Buy Grape B-Pop",
+ "meta_description": "The Geek Bar Pulse Grape B-Pop is your ultimate companion for a long-lasting and flavorful vaping experience. With an impressive 15,000 puff count, a gener",
+ "price_min": "23.0",
+ "price_max": "23.0",
+ "images": "media/buy-grape-b-pop-0.png",
+ "collections": "geek-bar-pulse, magic-mushrooms-to-buy"
+}

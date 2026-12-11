@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/synedica-cagrireta",
+ "slug": "synedica-cagrireta",
+ "template": "single-product",
+ "title": "Synedica CagriReta",
+ "meta_description": "Synedica CagriReta dual peptide research kit containing 4mg Cagrilintide and 40mg Retatrutide in separate pens. For research use only.",
+ "price_min": "190.0",
+ "price_max": "200.0",
+ "images": "media/synedica-cagrireta-0.jpg",
+ "collections": "anti-aging-longevity, fatloss-weight-management, growth-hormone"
+}

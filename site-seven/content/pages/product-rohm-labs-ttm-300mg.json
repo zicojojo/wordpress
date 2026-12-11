@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-ttm-300mg",
+ "slug": "rohm-labs-ttm-300mg",
+ "template": "single-product",
+ "title": "Rohm Labs TTM 300mg",
+ "meta_description": "Rohm Labs TTM 300mg is a research-grade injectable testosterone blend examined for sustained androgen response and strength modelling.",
+ "price_min": "50.0",
+ "price_max": "50.0",
+ "images": "media/rohm-labs-ttm-300mg-0.jpg",
+ "collections": "injectable-oils, rohm-labs-injectables"
+}

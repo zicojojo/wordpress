@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/alluvi-tirzepatide-40mg-pen",
+ "slug": "alluvi-tirzepatide-40mg-pen",
+ "template": "single-product",
+ "title": "Alluvi Tirzepatide 40mg Pen",
+ "meta_description": "Alluvi Tirzepatide 40mg Pen is a dual agonist peptide examined for GLP-1 and GIP receptor signalling, metabolic modelling, and glucose-response research.",
+ "price_min": "145.0",
+ "price_max": "145.0",
+ "images": "media/alluvi-tirzepatide-40mg-pen-0.jpg",
+ "collections": "fatloss-weight-management"
+}

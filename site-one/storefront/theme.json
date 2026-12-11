@@ -1,0 +1,356 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1440px",
+      "wideSize": "1920px"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "brand",
+          "color": "#0757f3",
+          "name": "Brand"
+        },
+        {
+          "slug": "secondary",
+          "color": "#ffffff",
+          "name": "Secondary"
+        },
+        {
+          "slug": "site-bg",
+          "color": "#ffffff",
+          "name": "Background"
+        },
+        {
+          "slug": "site-text",
+          "color": "#000000",
+          "name": "Text"
+        },
+        {
+          "slug": "site-muted",
+          "color": "#525252",
+          "name": "Muted"
+        },
+        {
+          "slug": "fill-base",
+          "color": "#f5f5f5",
+          "name": "Fill base"
+        },
+        {
+          "slug": "fill-secondary",
+          "color": "#f0f0f0",
+          "name": "Fill secondary"
+        },
+        {
+          "slug": "fill-thumbnail",
+          "color": "#f2f2f2",
+          "name": "Fill thumbnail"
+        },
+        {
+          "slug": "fill-hover",
+          "color": "#e8e8e8",
+          "name": "Fill hover"
+        },
+        {
+          "slug": "border-base",
+          "color": "#d6d6d6",
+          "name": "Border base"
+        },
+        {
+          "slug": "border-soft",
+          "color": "#e0e0e0",
+          "name": "Border soft"
+        },
+        {
+          "slug": "ink-hero",
+          "color": "#0b1020",
+          "name": "Hero ink"
+        },
+        {
+          "slug": "hero-eyebrow",
+          "color": "#8eb6ff",
+          "name": "Hero eyebrow"
+        },
+        {
+          "slug": "rating",
+          "color": "#00b67a",
+          "name": "Rating"
+        },
+        {
+          "slug": "whatsapp",
+          "color": "#25D366",
+          "name": "WhatsApp"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": false,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"DM Sans\", sans-serif",
+          "name": "DM Sans",
+          "slug": "body",
+          "fontFace": [
+            {
+              "fontFamily": "DM Sans",
+              "fontStyle": "normal",
+              "fontWeight": "100 1000",
+              "src": [
+                "file:./assets/fonts/dm-sans-variable.woff2"
+              ],
+              "fontDisplay": "swap"
+            }
+          ]
+        },
+        {
+          "fontFamily": "\"DM Sans Static\", sans-serif",
+          "name": "DM Sans static fallback",
+          "slug": "static-fallback",
+          "fontFace": [
+            {
+              "fontFamily": "DM Sans Static",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/dm-sans-400.ttf"
+              ],
+              "fontDisplay": "swap"
+            },
+            {
+              "fontFamily": "DM Sans Static",
+              "fontStyle": "normal",
+              "fontWeight": "500",
+              "src": [
+                "file:./assets/fonts/dm-sans-500.ttf"
+              ],
+              "fontDisplay": "swap"
+            },
+            {
+              "fontFamily": "DM Sans Static",
+              "fontStyle": "normal",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/dm-sans-600.ttf"
+              ],
+              "fontDisplay": "swap"
+            },
+            {
+              "fontFamily": "DM Sans Static",
+              "fontStyle": "normal",
+              "fontWeight": "700",
+              "src": [
+                "file:./assets/fonts/dm-sans-700.ttf"
+              ],
+              "fontDisplay": "swap"
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "12",
+          "slug": "xs",
+          "size": "12px"
+        },
+        {
+          "name": "14",
+          "slug": "sm",
+          "size": "14px"
+        },
+        {
+          "name": "15",
+          "slug": "base",
+          "size": "15px"
+        },
+        {
+          "name": "16",
+          "slug": "md",
+          "size": "16px"
+        },
+        {
+          "name": "18",
+          "slug": "lg",
+          "size": "18px"
+        },
+        {
+          "name": "20",
+          "slug": "xl",
+          "size": "20px"
+        },
+        {
+          "name": "24",
+          "slug": "2xl",
+          "size": "24px"
+        },
+        {
+          "name": "30",
+          "slug": "3xl",
+          "size": "30px"
+        },
+        {
+          "name": "36",
+          "slug": "4xl",
+          "size": "36px"
+        },
+        {
+          "name": "60",
+          "slug": "display",
+          "size": "60px"
+        }
+      ],
+      "defaultFontSizes": false,
+      "lineHeight": true,
+      "fontWeight": true
+    },
+    "spacing": {
+      "spacingScale": {
+        "steps": 0
+      },
+      "spacingSizes": [
+        {
+          "name": "4",
+          "slug": "4",
+          "size": "4px"
+        },
+        {
+          "name": "8",
+          "slug": "8",
+          "size": "8px"
+        },
+        {
+          "name": "12",
+          "slug": "12",
+          "size": "12px"
+        },
+        {
+          "name": "16",
+          "slug": "16",
+          "size": "16px"
+        },
+        {
+          "name": "24",
+          "slug": "24",
+          "size": "24px"
+        },
+        {
+          "name": "32",
+          "slug": "32",
+          "size": "32px"
+        },
+        {
+          "name": "48",
+          "slug": "48",
+          "size": "48px"
+        },
+        {
+          "name": "64",
+          "slug": "64",
+          "size": "64px"
+        },
+        {
+          "name": "96",
+          "slug": "96",
+          "size": "96px"
+        }
+      ],
+      "units": [
+        "px",
+        "rem",
+        "em",
+        "%",
+        "vw",
+        "vh"
+      ],
+      "defaultSpacingSizes": false,
+      "blockGap": true,
+      "margin": true,
+      "padding": true
+    },
+    "custom": {
+      "tokens": {
+        "brand": "#0757f3",
+        "site-bg": "#ffffff",
+        "site-text": "#000000",
+        "secondary": "#ffffff",
+        "site-muted": "#525252",
+        "site-fill-base": "#f5f5f5",
+        "site-fill-secondary": "#f0f0f0",
+        "site-fill-thumbnail": "#f2f2f2",
+        "site-fill-hover": "#e8e8e8",
+        "site-border-base": "#d6d6d6",
+        "site-border-soft": "#e0e0e0",
+        "header-bg": "#ffffff",
+        "header-text": "#000000",
+        "header-border": "rgba(0,0,0,.2)",
+        "announcement-bg": "#0757f3",
+        "announcement-text": "#ffffff",
+        "footer-bg": "#000000",
+        "footer-text": "#ffffff",
+        "footer-cl3": "rgba(255,255,255,.7)",
+        "footer-cl2": "rgba(255,255,255,.43)",
+        "footer-white10": "rgba(255,255,255,.1)",
+        "footer-hover": "#0757f3",
+        "footer-field-bg": "#ffffff",
+        "footer-field-text": "#000000",
+        "footer-field-border": "rgba(0,0,0,.12)",
+        "footer-field-placeholder": "rgba(0,0,0,.35)"
+      }
+    },
+    "blocks": {
+      "woocommerce/product-collection": {
+        "layout": {
+          "allowEditing": true
+        }
+      },
+      "woocommerce/product-template": {
+        "layout": {
+          "allowEditing": true
+        }
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|site-bg",
+      "text": "var:preset|color|site-text"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|body",
+      "fontSize": "var:preset|font-size|md",
+      "fontWeight": "400",
+      "lineHeight": "1.5"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|24",
+      "padding": {
+        "left": "var:preset|spacing|24",
+        "right": "var:preset|spacing|24"
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    },
+    {
+      "name": "announcement-bar",
+      "title": "Announcement bar",
+      "area": "uncategorized"
+    },
+    {
+      "name": "category-bar",
+      "title": "Category bar",
+      "area": "uncategorized"
+    }
+  ]
+}

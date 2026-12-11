@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-berry-blaze-cartridge",
+ "slug": "buy-berry-blaze-cartridge",
+ "template": "single-product",
+ "title": "Buy Berry Blaze Cartridge",
+ "meta_description": "",
+ "price_min": "30.0",
+ "price_max": "30.0",
+ "images": "media/buy-berry-blaze-cartridge-0.png",
+ "collections": "vape-disposables"
+}

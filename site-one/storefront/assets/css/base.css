@@ -1,0 +1,41 @@
+:root {
+  --space-4: var(--wp--preset--spacing--4);
+  --space-8: var(--wp--preset--spacing--8);
+  --space-12: var(--wp--preset--spacing--12);
+  --space-16: var(--wp--preset--spacing--16);
+  --space-24: var(--wp--preset--spacing--24);
+  --space-32: var(--wp--preset--spacing--32);
+  --space-48: var(--wp--preset--spacing--48);
+  --space-64: var(--wp--preset--spacing--64);
+  --content-width: 1440px;
+  --wide-width: 1920px;
+  --page-gutter: 40px;
+  --header-height: 76px;
+  --logo-height: 48px;
+  --font-small: var(--wp--preset--font-size--sm);
+  --font-nav: var(--wp--preset--font-size--base);
+  --font-body: var(--wp--preset--font-size--md);
+  --font-title: var(--wp--preset--font-size--4-xl);
+  --focus-width: 2px;
+  --focus-offset: 4px;
+  --line-width: 1px;
+  --control-size: 44px;
+  --footer-logo-filter: invert(1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: var(--space-24); }
+html body { margin: 0; padding: 0; background: var(--site-bg); color: var(--site-text); }
+img { max-width: 100%; height: auto; }
+a { text-underline-offset: .2em; }
+a:hover { color: var(--brand); }
+:where(a, button, input, select, textarea, summary):focus-visible { outline: var(--focus-width) solid var(--brand); outline-offset: var(--focus-offset); }
+:where(input, select, textarea, button) { font: inherit; }
+:where(input, select, textarea) { caret-color: var(--brand); }
+::selection { color: var(--secondary); background: var(--brand); }
+.wp-site-blocks { padding: 0; }
+.wp-site-blocks > * { margin-block: 0; }
+.wp-site-blocks > header, .wp-site-blocks > footer { max-width: none; }
+@media (max-width: 1023px) {
+  :root { --page-gutter: 16px; --header-height: 60px; --logo-height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

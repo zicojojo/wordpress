@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/blue-razz-ice",
+ "slug": "blue-razz-ice",
+ "template": "single-product",
+ "title": "Blue Razz Ice",
+ "meta_description": "Buy geek bar pulse for sale. Learn about the Blue Razz Ice Geek Bar Pulse 15000 Disposable Vape, a cutting-edge gadget made for discriminating fans",
+ "price_min": "32.0",
+ "price_max": "32.0",
+ "images": "media/blue-razz-ice-0.png",
+ "collections": "geek-bar-pulse, vape-disposables"
+}

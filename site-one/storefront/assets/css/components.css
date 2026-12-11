@@ -1,0 +1,615 @@
+.site-cart .wc-block-mini-cart__button { min-height: var(--control-size); padding: var(--space-8); color: var(--header-text); }
+.site-cart .wc-block-mini-cart__badge { background-color: var(--brand) !important; color: var(--secondary) !important; }
+
+/* Product Grid & Cards (exact source design) */
+.vapestore-product-grid ul.wc-block-product-template,
+.site-pdp-related ul.wc-block-product-template {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.vapestore-product-grid .wc-block-product,
+.site-pdp-related .wc-block-product {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, .06);
+  background: var(--site-bg);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, .08);
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+.vapestore-product-grid .wc-block-product.is-reveal-pending,
+.site-pdp-related .wc-block-product.is-reveal-pending {
+  opacity: 0;
+  transform: translateY(24px);
+  will-change: opacity, transform;
+}
+.vapestore-product-grid .wc-block-product.is-revealed,
+.site-pdp-related .wc-block-product.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 1s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms), transform 1s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms), box-shadow .3s ease;
+  will-change: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vapestore-product-grid .wc-block-product.is-reveal-pending,
+  .vapestore-product-grid .wc-block-product.is-revealed,
+  .site-pdp-related .wc-block-product.is-reveal-pending,
+  .site-pdp-related .wc-block-product.is-revealed {
+    opacity: 1;
+    transform: none;
+    transition: box-shadow .3s ease;
+  }
+}
+.vapestore-product-grid .wc-block-product:hover,
+.site-pdp-related .wc-block-product:hover {
+  box-shadow: 0 12px 30px rgba(15, 23, 42, .12);
+}
+.vapestore-product-grid .wc-block-components-product-image,
+.site-pdp-related .wc-block-components-product-image {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 1;
+  background: #f3f6fa;
+  overflow: hidden;
+}
+.vapestore-product-grid .wc-block-components-product-image img,
+.site-pdp-related .wc-block-components-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+.vapestore-product-grid .wc-block-product:hover .wc-block-components-product-image img,
+.site-pdp-related .wc-block-product:hover .wc-block-components-product-image img {
+  transform: scale(1.05);
+}
+.vapestore-product-grid .wc-block-components-product-sale-badge,
+.site-pdp-related .wc-block-components-product-sale-badge {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  right: auto;
+  z-index: 2;
+  margin: 0;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.vapestore-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 12px 16px 14px;
+  gap: 0;
+}
+.vapestore-card-body .wp-block-post-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  min-height: 44px;
+  color: var(--site-text);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.vapestore-card-body .wp-block-post-title a { color: inherit; text-decoration: none; }
+.vapestore-card-body .wp-block-post-title a:hover { color: var(--brand); }
+.vapestore-card-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  min-height: 28px;
+}
+.vapestore-card-price-row .wc-block-components-product-price {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--site-text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.vapestore-card-price-row .wc-block-components-product-price .wc-block-components-formatted-money-amount,
+.vapestore-card-price-row .wc-block-components-product-price .woocommerce-Price-amount {
+  font-weight: 600;
+}
+.vapestore-card-price-row .wc-block-components-product-price:has(ins) {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  align-items: baseline;
+  gap: 8px;
+}
+.vapestore-card-price-row .wc-block-components-product-price del {
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, .55);
+}
+.vapestore-card-price-row .wc-block-components-product-price ins {
+  text-decoration: none;
+}
+.vapestore-card-price-row .sku {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--site-muted);
+  flex: 0 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 45%;
+  text-align: right;
+}
+.vapestore-card-stock {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: var(--site-text);
+}
+.vapestore-card-stock.is-out { color: var(--site-muted); }
+.vapestore-stock-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
+.vapestore-card-body .wp-block-button,
+.vapestore-card-body .wc-block-components-product-button {
+  width: 100%;
+  margin-top: auto;
+}
+.vapestore-card-body .wp-block-button__link,
+.vapestore-card-body .wc-block-components-product-button__button {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.vapestore-card-body .wp-block-button__link:hover,
+.vapestore-card-body .wc-block-components-product-button__button:hover {
+  opacity: .92;
+  color: #fff;
+}
+.vapestore-card-body .wp-block-button__link.is-adding {
+  opacity: .6;
+  cursor: wait;
+}
+.vapestore-card-body .added_to_cart.wc-forward {
+  display: none !important;
+}
+.vapestore-card-qty-stepper {
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  width: 100%;
+  min-height: 42px;
+  border-radius: 8px;
+  background: var(--site-fill-secondary);
+  color: var(--site-text);
+  overflow: hidden;
+}
+.vapestore-card-qty-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 42px;
+  border: 0;
+  background: transparent;
+  color: var(--site-text);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+.vapestore-card-qty-btn:hover { background: var(--site-fill-hover); }
+.vapestore-card-qty-btn:disabled { opacity: .45; cursor: wait; }
+.vapestore-card-qty-val {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--site-text);
+}
+
+/* Archive & Search controls matching source */
+.site-archive-main { max-width: var(--wide-width); }
+.site-archive-header { max-width: 768px; margin-bottom: 24px; }
+.site-archive-header h1 { margin: 8px 0 12px; font-size: 36px; line-height: 42px; font-weight: 600; }
+.collection-rich-text { color: var(--site-muted); font-size: 15px; line-height: 24px; }
+.site-archive-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  margin-bottom: 24px;
+}
+.site-archive-controls-left,
+.site-archive-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.site-filters-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--site-border-soft);
+  border-radius: 8px;
+  background: var(--site-bg);
+  color: var(--site-text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color .2s ease, background-color .2s ease;
+}
+.site-filters-btn:hover { border-color: var(--site-text); background: var(--site-fill-base); }
+.site-archive-controls .woocommerce-result-count {
+  margin: 0;
+  font-size: 13px;
+  color: var(--site-muted);
+}
+.site-view-toggle {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--site-border-soft);
+  border-radius: 8px;
+  padding: 2px;
+  background: var(--site-bg);
+}
+.site-view-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--site-muted);
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease;
+}
+.site-view-btn.is-active,
+.site-view-btn:hover { background: var(--site-fill-secondary); color: var(--site-text); }
+.site-sort-prefix {
+  font-size: 14px;
+  color: var(--site-muted);
+  white-space: nowrap;
+}
+.site-archive-controls .woocommerce-ordering { margin: 0; }
+.site-archive-controls .woocommerce-ordering select {
+  min-height: 40px;
+  padding: 6px 32px 6px 12px;
+  border: 1px solid var(--site-border-soft);
+  border-radius: 8px;
+  background: var(--site-bg);
+  color: var(--site-text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Filters slide-over drawer */
+.site-filters-drawer[hidden] { display: none; }
+.site-filters-drawer { position: fixed; inset: 0; z-index: 60; }
+.site-filters-scrim { position: absolute; inset: 0; background: rgba(0, 0, 0, .45); }
+.site-filters-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(360px, 100vw);
+  height: 100%;
+  background: var(--site-bg);
+  color: var(--site-text);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .2);
+}
+.site-filters-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--site-border-soft);
+}
+.site-filters-head h2 { margin: 0; font-size: 18px; font-weight: 600; }
+.site-filters-close {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--site-muted);
+  cursor: pointer;
+}
+.site-filters-body { flex: 1; overflow-y: auto; padding: 20px; display: grid; gap: 24px; align-content: start; }
+.site-filters-section h3 { margin: 0 0 12px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--site-muted); }
+.site-filters-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.site-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--site-border-soft);
+  border-radius: 999px;
+  color: var(--site-text);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.site-filter-chip.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
+.site-filters-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.site-filters-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: var(--site-text);
+  font-size: 14px;
+  text-decoration: none;
+}
+.site-filters-list a:hover { background: var(--site-fill-base); color: var(--brand); }
+.site-filter-count { font-size: 12px; color: var(--site-muted); }
+
+/* List view toggle on product grids */
+.vapestore-product-grid.is-list-view ul.wc-block-product-template {
+  grid-template-columns: 1fr !important;
+}
+.vapestore-product-grid.is-list-view .wc-block-product {
+  flex-direction: row;
+  align-items: center;
+  padding: 12px;
+  gap: 20px;
+}
+.vapestore-product-grid.is-list-view .wc-block-components-product-image {
+  width: 160px;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+.vapestore-product-grid.is-list-view .vapestore-card-body { padding: 4px 8px; }
+.vapestore-product-grid.is-list-view .vapestore-card-body .wp-block-button,
+.vapestore-product-grid.is-list-view .vapestore-card-qty-stepper { max-width: 240px; }
+
+/* Pagination Controls */
+.site-main .wp-block-query-pagination {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.site-main .wp-block-query-pagination-numbers {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.site-main .wp-block-query-pagination :is(a, span.current, span.dots) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--site-border-soft);
+  border-radius: 8px;
+  background: var(--site-bg);
+  color: var(--site-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color .2s ease, background-color .2s ease, color .2s ease;
+}
+.site-main .wp-block-query-pagination a:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--site-fill-base);
+}
+.site-main .wp-block-query-pagination span.current {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: #fff;
+}
+
+.woocommerce-breadcrumb { margin-bottom: 16px; font-size: 13px; color: var(--site-muted); }
+.woocommerce-breadcrumb a { color: var(--site-muted); text-decoration: none; }
+.woocommerce-breadcrumb a:hover { color: var(--brand); }
+
+/* Single Product Page (matching source PDP) */
+.site-pdp-main { max-width: var(--wide-width); }
+.site-pdp-columns { gap: 32px; align-items: flex-start; }
+.site-pdp-gallery-card { border: 1px solid var(--site-border-soft); border-radius: 10px; background: var(--site-bg); padding: 16px; overflow: hidden; }
+.site-pdp-gallery-card .onsale { display: none; }
+.site-pdp-gallery-card img { display: block; width: 100%; height: auto; object-fit: contain; max-height: 560px; margin-inline: auto; }
+.site-pdp-right { position: sticky; top: 100px; }
+.site-pdp-right > .sku,
+.site-pdp-sku { font-size: 13px; font-weight: 500; color: var(--site-muted); margin-bottom: 8px; display: block; text-transform: uppercase; letter-spacing: .04em; }
+.site-pdp-title { margin: 0 0 16px; font-size: 27px !important; font-weight: 500; line-height: 1.25 !important; }
+.site-pdp-price { margin: 0 0 8px; font-size: 22px; font-weight: 700; }
+.site-pdp-price:has(ins) { display: inline-flex; flex-direction: row-reverse; align-items: baseline; gap: 12px; }
+.site-pdp-price del { font-size: 15px; font-weight: 400; color: var(--site-muted); }
+.site-pdp-price ins { text-decoration: none; }
+.site-pdp-stock { margin: 0 0 16px; font-size: 13px; color: var(--site-muted); }
+.site-pdp-right .cart { display: flex; flex-direction: row; align-items: stretch; gap: 10px; margin-bottom: 16px; }
+.wp-block-add-to-cart-form .stock { display: none; }
+.site-pdp-right .single_add_to_cart_button { flex: 1; min-height: 46px; border: 0; border-radius: 8px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; }
+.site-pdp-right .quantity .qty { min-height: 46px; width: 76px; padding: 0 10px; border: 1px solid var(--site-border-base); border-radius: 8px; }
+.site-pdp-share { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 16px 0 24px; }
+.site-pdp-share a, .site-pdp-share button {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--site-border-base);
+  background: var(--site-bg); color: var(--site-text); cursor: pointer; text-decoration: none;
+}
+.site-pdp-share a:hover, .site-pdp-share button:hover { border-color: var(--brand); color: var(--brand); }
+.site-pdp-specs { border: 1px solid var(--site-border-soft); border-radius: 10px; padding: 16px 20px; background: var(--site-bg); margin-bottom: 20px; }
+.site-pdp-specs h2 { margin: 0 0 12px; font-size: 16px; font-weight: 600; }
+.site-pdp-specs ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; color: var(--site-muted); }
+.site-pdp-details { margin-top: 32px; }
+.site-pdp-details-tabs { border-bottom: 1px solid var(--site-border-base); margin-bottom: 24px; }
+.site-pdp-details-tabs h2 { position: relative; display: inline-block; margin: 0; padding-bottom: 14px; font-size: 17px; font-weight: 600; }
+.site-pdp-details-tabs h2::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 100%; height: 2px; background: var(--brand); }
+.pdp-description-html { font-size: 15px; line-height: 1.85; color: var(--site-muted); }
+.pdp-description-html h3, .pdp-description-html h4 { color: var(--site-text); margin: 24px 0 10px; }
+.pdp-description-html a { color: var(--brand); }
+.site-pdp-related { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--site-border-soft); }
+.site-pdp-related > h2 { margin: 0 0 20px; font-size: 24px; font-weight: 600; }
+
+/* About Us & Policy pages */
+.site-about-page { max-width: 1200px; margin-inline: auto; }
+.site-about-subtitle { max-width: 760px; margin: 0 auto 40px; text-align: center; font-size: 16px; line-height: 26px; color: var(--site-muted); }
+.site-about-grid { display: grid; grid-template-columns: 0.42fr 0.58fr; gap: 40px; align-items: start; }
+.site-about-aside h2 { margin: 0; font-size: 26px; font-weight: 600; }
+.site-about-body { font-size: 15px; line-height: 26px; color: var(--site-muted); }
+.site-about-body h2, .site-about-body h3 { color: var(--site-text); margin: 24px 0 10px; }
+.site-about-body a { color: var(--brand); }
+.site-about-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--site-border-soft); }
+.site-about-metric-val { margin: 0; font-size: 36px; font-weight: 600; color: var(--site-text); }
+.site-about-metric-label { margin: 8px 0 4px; font-size: 15px; font-weight: 600; color: var(--site-text); }
+.site-about-metric-text { margin: 0; font-size: 14px; line-height: 22px; color: var(--site-muted); }
+.policy-html-card { border-radius: 12px; border: 1px solid var(--site-border-soft); background: var(--site-fill-base); padding: 28px 32px; max-width: 960px; }
+.policy-html h2 { margin: 24px 0 10px; font-size: 20px; }
+.policy-html p, .policy-html li { font-size: 15px; line-height: 25px; color: var(--site-muted); }
+
+/* Blog / Guides Archive & Single Guide Detail (matching source) */
+.site-guides-main { max-width: var(--wide-width); padding-top: 32px; padding-bottom: 80px; }
+.site-guides-heading { margin: 8px 0 12px; font-size: 48px !important; line-height: 1.05 !important; font-weight: 600; letter-spacing: -.025em; color: #595959; }
+.site-guides-lead { max-width: 720px; margin: 0 0 36px; font-size: 16px; line-height: 26px; color: var(--site-muted); }
+.site-post-grid { gap: 24px; }
+.site-guides-archive-grid .wp-block-post { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--site-border-soft); border-radius: 16px; background: var(--site-bg); transition: box-shadow .25s ease, transform .25s ease; }
+.site-guides-archive-grid .wp-block-post:hover { box-shadow: 0 12px 30px rgba(15, 23, 42, .08); transform: translateY(-2px); }
+.site-guides-archive-grid .wp-block-post-featured-image { margin: 0; background: #f3f4f6; }
+.site-guides-archive-grid .wp-block-post-featured-image img { width: 100%; height: 100%; object-fit: cover; }
+.site-guide-card-meta { padding: 24px 24px 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; color: var(--site-muted); gap: 6px; }
+.site-guide-card-meta p { margin: 0; }
+.site-guides-archive-grid .wp-block-post-title { padding: 12px 24px 0; margin: 0; font-size: 22px; font-weight: 600; line-height: 28px; }
+.site-guides-archive-grid .wp-block-post-title a { color: var(--site-text); text-decoration: none; }
+.site-guides-archive-grid .wp-block-post-title a:hover { color: var(--brand); }
+.site-guides-archive-grid .wp-block-post-excerpt { padding: 12px 24px 24px; margin: 0; font-size: 14px; line-height: 22px; color: var(--site-muted); display: flex; flex-direction: column; gap: 16px; }
+.site-guides-archive-grid .wp-block-post-excerpt__excerpt { margin: 0; }
+.site-guides-archive-grid .wp-block-post-excerpt__more-link { color: var(--brand); font-weight: 600; text-decoration: none; }
+.site-guides-archive-grid .wp-block-post-excerpt__more-link:hover { text-decoration: underline; }
+.site-post-grid .wp-block-post-date { color: var(--site-muted); font-size: 12px; }
+
+/* Single Guide Detail Page (max-w-3xl centered layout) */
+.site-guide-entry { max-width: var(--wide-width); padding-top: 32px; padding-bottom: 80px; }
+.site-guide-article,
+.site-more-guides { max-width: 768px; margin-inline: auto; }
+.site-guide-eyebrow-meta { margin-top: 24px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--site-muted); gap: 6px; }
+.site-guide-eyebrow-meta p { margin: 0; }
+.site-guide-header h1 { margin: 12px 0 0; font-size: 48px !important; line-height: 1.05 !important; font-weight: 600; letter-spacing: -.025em; color: #595959; }
+.site-guide-lead { margin: 16px 0 0; font-size: 18px; line-height: 28px; color: var(--site-muted); }
+.site-guide-lead .wp-block-post-excerpt__excerpt { margin: 0; }
+.site-guide-hero-image { margin: 32px 0 0; border-radius: 24px; overflow: hidden; background: #f3f4f6; }
+.site-guide-hero-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.site-guide-article .wp-block-post-content { max-width: none; margin-top: 32px; }
+.blog-content { font-size: 16px; line-height: 28px; color: var(--site-text); }
+.blog-content > * + * { margin-top: 18px; }
+.blog-content h2 { margin: 36px 0 12px; font-size: 26px; line-height: 34px; font-weight: 600; color: var(--site-text); }
+.blog-content h3 { margin: 24px 0 8px; font-size: 19px; line-height: 26px; font-weight: 600; color: var(--site-text); }
+.blog-content p { margin: 0 0 16px; color: var(--site-muted); }
+.blog-content strong { color: var(--site-text); }
+.blog-content a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+.blog-content ul, .blog-content ol { padding-left: 22px; margin: 12px 0 20px; color: var(--site-muted); display: grid; gap: 8px; }
+.blog-content > div { border: 1px solid var(--site-border-soft); border-radius: 16px; background: var(--site-fill-base); padding: 18px 20px; margin: 24px 0; }
+.blog-content img { border-radius: 16px; margin: 24px auto; border: 1px solid var(--site-border-soft); }
+.site-guide-article ul.mt-8,
+.site-guide-article ul:has(a[href*="/tag/"]) {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.site-guide-article ul:has(a[href*="/tag/"]) a {
+  display: inline-flex;
+  padding: 5px 12px;
+  border: 1px solid var(--site-border-soft);
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--site-muted);
+  text-decoration: none;
+  transition: color .2s ease, border-color .2s ease;
+}
+.site-guide-article ul:has(a[href*="/tag/"]) a:hover { color: var(--brand); border-color: var(--brand); }
+.site-more-guides { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--site-border-soft); }
+.site-more-guides h2 { margin: 0 0 20px; font-size: 24px; font-weight: 600; }
+.site-more-guides-grid { gap: 20px; }
+.site-more-guides-grid h3 { margin: 0; font-size: 16px; font-weight: 600; line-height: 22px; }
+.site-more-guides-grid h3 a { color: var(--site-text); text-decoration: none; }
+.site-more-guides-grid h3 a:hover { color: var(--brand); }
+.site-more-guides-grid .wp-block-post-excerpt { margin: 8px 0 0; font-size: 14px; line-height: 22px; color: var(--site-muted); }
+.site-main .wp-block-search { max-width: 640px; }
+.site-main .wp-block-search__input { min-width: 0; min-height: var(--control-size); border: var(--line-width) solid var(--site-border-base); background: var(--site-bg); color: var(--site-text); }
+.site-main .wp-block-search__button, .site-main .wp-element-button { min-height: var(--control-size); background: var(--brand); color: var(--secondary); border-radius: 8px; }
+.site-main .woocommerce input, .site-main .woocommerce select { min-height: var(--control-size); }
+.site-main .woocommerce .woocommerce-ordering { max-width: 100%; }
+
+@media (max-width: 1279px) {
+  .vapestore-product-grid ul.wc-block-product-template,
+  .site-pdp-related ul.wc-block-product-template {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 1023px) {
+  .site-pdp-right { position: static; }
+  .site-about-grid { grid-template-columns: 1fr; gap: 20px; }
+  .site-about-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .site-post-grid, .site-more-guides-grid { grid-template-columns: 1fr !important; }
+  .site-guides-heading, .site-guide-header h1 { font-size: 32px !important; }
+  .vapestore-product-grid ul.wc-block-product-template,
+  .site-pdp-related ul.wc-block-product-template {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+  .vapestore-card-body { padding: 10px 12px 12px; }
+  .vapestore-card-body .wp-block-post-title { font-size: 14px; line-height: 19px; min-height: 38px; }
+  .vapestore-card-price-row .wc-block-components-product-price { font-size: 16px; }
+  .site-main .woocommerce .woocommerce-result-count, .site-main .woocommerce .woocommerce-ordering { float: none; }
+}
+
+/* Source collection guidance follows the catalogue, including empty collections. */
+.site-collection-copy { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--site-border-soft); }
+.site-collection-copy:empty { display: none; }
+.collection-rich-text h2 { margin: 32px 0 16px; color: var(--site-text); font-size: 24px; line-height: 1.3; }
+.collection-rich-text h2:first-child { margin-top: 0; }
+.collection-rich-text h3 { margin: 24px 0 12px; color: var(--site-text); font-size: 18px; line-height: 1.4; }
+.collection-rich-text p, .collection-rich-text ul { margin-bottom: 16px; }
+.collection-rich-text li + li { margin-top: 8px; }
+.collection-rich-text a { color: var(--brand); text-underline-offset: 3px; }
+.collection-rich-text a:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }

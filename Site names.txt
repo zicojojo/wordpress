@@ -1,0 +1,9 @@
+SITE=site-three
+PORT=8082
+URL=https://supervapeshop.com
+cd ~/Documents/Projects/wordpress && source .venv/bin/activate
+
+SITE=site-four
+PORT=8083
+URL=https://zvaping.com
+cd ~/Documents/Projects/wordpress && source .venv/bin/activate

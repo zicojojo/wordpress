@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-raw-mdma",
+ "slug": "buy-raw-mdma",
+ "template": "single-product",
+ "title": "Buy Raw MDMA",
+ "meta_description": "",
+ "price_min": "42.5",
+ "price_max": "42.5",
+ "images": "media/buy-raw-mdma-0.png, media/buy-raw-mdma-1.png",
+ "collections": "dmt-products, mdma-for-sale-online, vape-disposables"
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-brunch-orange-vape-pen-2",
+ "slug": "buy-brunch-orange-vape-pen-2",
+ "template": "single-product",
+ "title": "Buy BRUNCH Orange Vape Pen",
+ "meta_description": "",
+ "price_min": "30.0",
+ "price_max": "30.0",
+ "images": "media/buy-brunch-orange-vape-pen-2-0.png, media/buy-brunch-orange-vape-pen-2-1.png, media/buy-brunch-orange-vape-pen-2-2.png, media/buy-brunch-orange-vape-pen-2-3.png, media/buy-brunch-orange-vape-pen-2-4.png, media/buy-brunch-orange-vape-pen-2-5.png",
+ "collections": "vape-disposables"
+}

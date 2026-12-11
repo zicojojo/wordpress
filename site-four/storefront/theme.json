@@ -1,0 +1,561 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "brdcolor-gray-500",
+          "name": "Brdcolor Gray 500",
+          "color": "rgba(0,0,0,0.2)"
+        },
+        {
+          "slug": "wp-admin-theme-color-darker-20",
+          "name": "Wp Admin Theme Color Darker 20",
+          "color": "#183ad6"
+        },
+        {
+          "slug": "bgcolor-gray-100",
+          "name": "Bgcolor Gray 100",
+          "color": "#f7f7f7"
+        },
+        {
+          "slug": "vivid-purple",
+          "name": "Vivid Purple",
+          "color": "#9b51e0"
+        },
+        {
+          "slug": "wp-bound-block-color",
+          "name": "Wp Bound Block Color",
+          "color": "#7a00df"
+        },
+        {
+          "slug": "yith-wcan-labels_style_background",
+          "name": "Yith Wcan Labels_Style_Background",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "wd-widget-title-color",
+          "name": "Wd Widget Title Color",
+          "color": "#333"
+        },
+        {
+          "slug": "yith-wcan-labels_style_text_active",
+          "name": "Yith Wcan Labels_Style_Text_Active",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "color-gray-300",
+          "name": "Color Gray 300",
+          "color": "#bbb"
+        },
+        {
+          "slug": "notices-warning-bg",
+          "name": "Notices Warning Bg",
+          "color": "#E0B252"
+        },
+        {
+          "slug": "kl-reviews-color-light-gray",
+          "name": "Kl Reviews Color Light Gray",
+          "color": "#e9e9eb"
+        },
+        {
+          "slug": "color-gray-500",
+          "name": "Color Gray 500",
+          "color": "#777"
+        },
+        {
+          "slug": "luminous-vivid-orange",
+          "name": "Luminous Vivid Orange",
+          "color": "#ff6900"
+        },
+        {
+          "slug": "bgcolor-white",
+          "name": "Bgcolor White",
+          "color": "#fff"
+        },
+        {
+          "slug": "color-white",
+          "name": "Color White",
+          "color": "#fff"
+        },
+        {
+          "slug": "btn-default-bgcolor-hover",
+          "name": "Btn Default Bgcolor Hover",
+          "color": "#efefef"
+        },
+        {
+          "slug": "notices-success-bg",
+          "name": "Notices Success Bg",
+          "color": "#459647"
+        },
+        {
+          "slug": "color-gray-400",
+          "name": "Color Gray 400",
+          "color": "#a5a5a5"
+        },
+        {
+          "slug": "vivid-cyan-blue",
+          "name": "Vivid Cyan Blue",
+          "color": "#0693e3"
+        },
+        {
+          "slug": "yith-wcan-labels_style_text",
+          "name": "Yith Wcan Labels_Style_Text",
+          "color": "#434343"
+        },
+        {
+          "slug": "yith-wcan-anchors_style_text_hover",
+          "name": "Yith Wcan Anchors_Style_Text_Hover",
+          "color": "#A7144C"
+        },
+        {
+          "slug": "pale-cyan-blue",
+          "name": "Pale Cyan Blue",
+          "color": "#8ed1fc"
+        },
+        {
+          "slug": "wd-title-color",
+          "name": "Wd Title Color",
+          "color": "#242424"
+        },
+        {
+          "slug": "color-gray-100",
+          "name": "Color Gray 100",
+          "color": "#f7f7f7"
+        },
+        {
+          "slug": "btn-default-color",
+          "name": "Btn Default Color",
+          "color": "#333"
+        },
+        {
+          "slug": "btn-accented-bgcolor",
+          "name": "Btn Accented Bgcolor",
+          "color": "rgb(18,70,171)"
+        },
+        {
+          "slug": "vivid-red",
+          "name": "Vivid Red",
+          "color": "#cf2e2e"
+        },
+        {
+          "slug": "wd-text-color",
+          "name": "Wd Text Color",
+          "color": "#777777"
+        },
+        {
+          "slug": "wd-link-color-hover",
+          "name": "Wd Link Color Hover",
+          "color": "rgb(24,128,173)"
+        },
+        {
+          "slug": "wd-link-color",
+          "name": "Wd Link Color",
+          "color": "rgb(26,85,168)"
+        },
+        {
+          "slug": "black",
+          "name": "Black",
+          "color": "#000000"
+        },
+        {
+          "slug": "yith-wcan-labels_style_background_active",
+          "name": "Yith Wcan Labels_Style_Background_Active",
+          "color": "#A7144C"
+        },
+        {
+          "slug": "wd-entities-title-color-hover",
+          "name": "Wd Entities Title Color Hover",
+          "color": "rgb(51 51 51 / 65%)"
+        },
+        {
+          "slug": "brdcolor-gray-300",
+          "name": "Brdcolor Gray 300",
+          "color": "rgba(0,0,0,0.105)"
+        },
+        {
+          "slug": "brdcolor-gray-200",
+          "name": "Brdcolor Gray 200",
+          "color": "rgba(0,0,0,0.075)"
+        },
+        {
+          "slug": "yith-wcan-labels_style_text_hover",
+          "name": "Yith Wcan Labels_Style_Text_Hover",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "yith-wcan-labels_style_background_hover",
+          "name": "Yith Wcan Labels_Style_Background_Hover",
+          "color": "#A7144C"
+        },
+        {
+          "slug": "bgcolor-gray-300",
+          "name": "Bgcolor Gray 300",
+          "color": "#f1f1f1"
+        },
+        {
+          "slug": "color-gray-800",
+          "name": "Color Gray 800",
+          "color": "#333"
+        },
+        {
+          "slug": "btn-accented-bgcolor-hover",
+          "name": "Btn Accented Bgcolor Hover",
+          "color": "rgb(16,64,156)"
+        },
+        {
+          "slug": "pale-pink",
+          "name": "Pale Pink",
+          "color": "#f78da7"
+        },
+        {
+          "slug": "btn-accented-color",
+          "name": "Btn Accented Color",
+          "color": "#fff"
+        },
+        {
+          "slug": "yith-wcan-anchors_style_text",
+          "name": "Yith Wcan Anchors_Style_Text",
+          "color": "#434343"
+        },
+        {
+          "slug": "wd-main-bgcolor",
+          "name": "Wd Main Bgcolor",
+          "color": "#fff"
+        },
+        {
+          "slug": "yith-wcan-filters_colors_accent",
+          "name": "Yith Wcan Filters_Colors_Accent",
+          "color": "#A7144C"
+        },
+        {
+          "slug": "yith-wcan-filters_colors_background",
+          "name": "Yith Wcan Filters_Colors_Background",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "bgcolor-gray-400",
+          "name": "Bgcolor Gray 400",
+          "color": "rgba(187,187,187,0.4)"
+        },
+        {
+          "slug": "cyan-bluish-gray",
+          "name": "Cyan Bluish Gray",
+          "color": "#abb8c3"
+        },
+        {
+          "slug": "wd-form-brd-color-focus",
+          "name": "Wd Form Brd Color Focus",
+          "color": "rgba(0,0,0,0.15)"
+        },
+        {
+          "slug": "vivid-green-cyan",
+          "name": "Vivid Green Cyan",
+          "color": "#00d084"
+        },
+        {
+          "slug": "wd-primary-color",
+          "name": "Wd Primary Color",
+          "color": "rgb(18,70,171)"
+        },
+        {
+          "slug": "btn-default-bgcolor",
+          "name": "Btn Default Bgcolor",
+          "color": "#f7f7f7"
+        },
+        {
+          "slug": "brdcolor-gray-400",
+          "name": "Brdcolor Gray 400",
+          "color": "rgba(0,0,0,0.12)"
+        },
+        {
+          "slug": "wp-editor-canvas-background",
+          "name": "Wp Editor Canvas Background",
+          "color": "#ddd"
+        },
+        {
+          "slug": "notices-success-color",
+          "name": "Notices Success Color",
+          "color": "#fff"
+        },
+        {
+          "slug": "yith-wcan-anchors_style_text_active",
+          "name": "Yith Wcan Anchors_Style_Text_Active",
+          "color": "#A7144C"
+        },
+        {
+          "slug": "wp-admin-theme-color",
+          "name": "Wp Admin Theme Color",
+          "color": "#3858e9"
+        },
+        {
+          "slug": "color-gray-900",
+          "name": "Color Gray 900",
+          "color": "#242424"
+        },
+        {
+          "slug": "wd-form-brd-color",
+          "name": "Wd Form Brd Color",
+          "color": "rgba(0,0,0,0.1)"
+        },
+        {
+          "slug": "color-gray-700",
+          "name": "Color Gray 700",
+          "color": "#555"
+        },
+        {
+          "slug": "notices-warning-color",
+          "name": "Notices Warning Color",
+          "color": "#fff"
+        },
+        {
+          "slug": "color-gray-600",
+          "name": "Color Gray 600",
+          "color": "#666"
+        },
+        {
+          "slug": "wd-entities-title-color",
+          "name": "Wd Entities Title Color",
+          "color": "#333333"
+        },
+        {
+          "slug": "color-gray-200",
+          "name": "Color Gray 200",
+          "color": "#f1f1f1"
+        },
+        {
+          "slug": "wp-block-synced-color",
+          "name": "Wp Block Synced Color",
+          "color": "#7a00df"
+        },
+        {
+          "slug": "luminous-vivid-amber",
+          "name": "Luminous Vivid Amber",
+          "color": "#fcb900"
+        },
+        {
+          "slug": "btn-default-color-hover",
+          "name": "Btn Default Color Hover",
+          "color": "#333"
+        },
+        {
+          "slug": "light-green-cyan",
+          "name": "Light Green Cyan",
+          "color": "#7bdcb5"
+        },
+        {
+          "slug": "wd-alternative-color",
+          "name": "Wd Alternative Color",
+          "color": "rgb(95,171,18)"
+        },
+        {
+          "slug": "yith-wcan-filters_colors_titles",
+          "name": "Yith Wcan Filters_Colors_Titles",
+          "color": "#434343"
+        },
+        {
+          "slug": "btn-accented-color-hover",
+          "name": "Btn Accented Color Hover",
+          "color": "#fff"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "wp-admin-theme-color-darker-10",
+          "name": "Wp Admin Theme Color Darker 10",
+          "color": "#2145e6"
+        },
+        {
+          "slug": "bgcolor-gray-200",
+          "name": "Bgcolor Gray 200",
+          "color": "#f7f7f7"
+        },
+        {
+          "slug": "site-background",
+          "name": "Site Background",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "slug": "site-foreground",
+          "name": "Site Foreground",
+          "color": "rgb(119, 119, 119)"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontSizes": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "size": "16px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "14",
+          "name": "14",
+          "size": "14px"
+        },
+        {
+          "slug": "15",
+          "name": "15",
+          "size": "15px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "18",
+          "name": "18",
+          "size": "18px"
+        },
+        {
+          "slug": "20",
+          "name": "20",
+          "size": "20px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "30",
+          "name": "30",
+          "size": "30px"
+        },
+        {
+          "slug": "36",
+          "name": "36",
+          "size": "36px"
+        },
+        {
+          "slug": "60",
+          "name": "60",
+          "size": "60px"
+        }
+      ],
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "fontFamily": "\"Work Sans\", Arial, Helvetica, sans-serif"
+        },
+        {
+          "slug": "heading",
+          "name": "Heading",
+          "fontFamily": "Mulish, Arial, Helvetica, sans-serif"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1250px",
+      "wideSize": "1920px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "4",
+          "name": "4",
+          "size": "4px"
+        },
+        {
+          "slug": "8",
+          "name": "8",
+          "size": "8px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "32",
+          "name": "32",
+          "size": "32px"
+        },
+        {
+          "slug": "48",
+          "name": "48",
+          "size": "48px"
+        },
+        {
+          "slug": "64",
+          "name": "64",
+          "size": "64px"
+        },
+        {
+          "slug": "96",
+          "name": "96",
+          "size": "96px"
+        }
+      ]
+    },
+    "custom": {
+      "radii": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "2xl": "24px",
+        "pill": "999px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "rgb(255, 255, 255)",
+      "text": "rgb(119, 119, 119)"
+    },
+    "typography": {
+      "fontSize": "16px",
+      "fontFamily": "\"Work Sans\", Arial, Helvetica, sans-serif",
+      "lineHeight": "25.6px"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|24"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "Mulish, Arial, Helvetica, sans-serif"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

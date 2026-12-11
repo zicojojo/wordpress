@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/vls-tirzepatide-20mg-pen",
+ "slug": "vls-tirzepatide-20mg-pen",
+ "template": "single-product",
+ "title": "VLS Tirzepatide 20mg Pen",
+ "meta_description": "VLS Tirzepatide 20mg Pen is a premium dual-agonist peptide studied for appetite control, improved metabolic response, and advanced weight-loss research.",
+ "price_min": "110.0",
+ "price_max": "110.0",
+ "images": "media/vls-tirzepatide-20mg-pen-0.jpg, media/vls-tirzepatide-20mg-pen-1.jpg",
+ "collections": "fatloss-weight-management"
+}

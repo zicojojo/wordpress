@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-gmo-cartridge",
+ "slug": "buy-gmo-cartridge",
+ "template": "single-product",
+ "title": "Buy GMO Cartridge",
+ "meta_description": "",
+ "price_min": "39.3",
+ "price_max": "65.5",
+ "images": "media/buy-gmo-cartridge-0.png, media/buy-gmo-cartridge-1.png, media/buy-gmo-cartridge-2.png, media/buy-gmo-cartridge-3.png",
+ "collections": "vape-disposables, dose-psilocybin"
+}

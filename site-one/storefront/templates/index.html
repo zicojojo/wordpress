@@ -1,0 +1,44 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","className":"site-home","layout":{"type":"default"}} -->
+<main class="wp-block-group site-home">
+<!-- wp:pattern {"slug":"vapestore-au/home-hero"} /-->
+<!-- wp:group {"className":"site-home-container","layout":{"type":"default"}} -->
+<div class="wp-block-group site-home-container">
+<!-- wp:pattern {"slug":"vapestore-au/category-rail"} /-->
+<!-- wp:pattern {"slug":"vapestore-au/home-models"} /-->
+<section class="site-home-section site-popular-section" aria-labelledby="home-popular-title">
+	<div class="site-section-head">
+		<div class="site-section-head-copy">
+			<p class="site-section-eyebrow">In stock</p>
+			<h2 id="home-popular-title" class="site-section-title">Popular products</h2>
+		</div>
+		<a class="site-section-link" href="/shop/">View all</a>
+	</div>
+	<!-- wp:woocommerce/product-collection {"queryId":0,"query":{"woocommerceAttributes":[],"woocommerceStockStatus":["instock"],"taxQuery":{},"isProductCollectionBlock":true,"perPage":8,"pages":1,"offset":0,"postType":"product","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"tagName":"div","dimensions":{"widthType":"fill","fixedWidth":""},"displayLayout":{"type":"flex","columns":4,"shrinkColumns":true},"convertedFromProducts":false,"queryContextIncludes":["collection"],"align":"wide","className":"vapestore-product-grid"} -->
+	<div class="wp-block-woocommerce-product-collection alignwide vapestore-product-grid">
+		<!-- wp:woocommerce/product-template -->
+		<!-- wp:woocommerce/product-image {"showSaleBadge":false,"imageSizing":"thumbnail","isDescendentOfQueryLoop":true,"aspectRatio":"1"} -->
+			<!-- wp:woocommerce/product-sale-badge {"align":"left"} /-->
+		<!-- /wp:woocommerce/product-image -->
+		<!-- wp:group {"className":"vapestore-card-body","layout":{"type":"default"}} -->
+		<div class="wp-block-group vapestore-card-body">
+			<!-- wp:post-title {"textAlign":"left","level":3,"isLink":true,"fontSize":"md","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->
+			<!-- wp:group {"className":"vapestore-card-price-row","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+			<div class="wp-block-group vapestore-card-price-row">
+				<!-- wp:woocommerce/product-price {"textAlign":"left","fontSize":"lg"} /-->
+				<!-- wp:woocommerce/product-sku {"fontSize":"xs"} /-->
+			</div>
+			<!-- /wp:group -->
+			<!-- wp:woocommerce/product-button {"textAlign":"center","fontSize":"sm"} /-->
+		</div>
+		<!-- /wp:group -->
+		<!-- /wp:woocommerce/product-template -->
+	</div>
+	<!-- /wp:woocommerce/product-collection -->
+</section>
+</div>
+<!-- /wp:group -->
+<!-- wp:pattern {"slug":"vapestore-au/home-sections"} /-->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

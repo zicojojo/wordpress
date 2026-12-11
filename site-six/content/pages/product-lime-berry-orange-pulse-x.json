@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/lime-berry-orange-pulse-x",
+ "slug": "lime-berry-orange-pulse-x",
+ "template": "single-product",
+ "title": "Lime Berry Orange | Pulse X",
+ "meta_description": "Lime Berry Orange by Geek Bar Pulse X combines tangy lime, juicy berry notes, and zesty orange into a vibrant fruit-inspired flavor profile. Together, these",
+ "price_min": "40.0",
+ "price_max": "40.0",
+ "images": "media/lime-berry-orange-pulse-x-0.png, media/lime-berry-orange-pulse-x-1.png",
+ "collections": "geek-bar-pulse-x, vape-disposables"
+}

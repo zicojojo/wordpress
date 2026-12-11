@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/zycare-npp-100mg",
+ "slug": "zycare-npp-100mg",
+ "template": "single-product",
+ "title": "Zycare NPP 100mg Injection",
+ "meta_description": "Zycare NPP 100mg is a research-grade injectable examined for muscle recovery, joint-support modelling, and short-ester anabolic-response studies.",
+ "price_min": "45.0",
+ "price_max": "45.0",
+ "images": "media/zycare-npp-100mg-0.jpg",
+ "collections": "injectable-oils"
+}

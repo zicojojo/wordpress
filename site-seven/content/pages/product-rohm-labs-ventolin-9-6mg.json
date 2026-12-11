@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-ventolin-9-6mg",
+ "slug": "rohm-labs-ventolin-9-6mg",
+ "template": "single-product",
+ "title": "Rohm Labs Ventolin 9.6mg",
+ "meta_description": "Rohm Labs Ventolin 9.6mg is a research-grade oral compound examined for respiratory function and endurance-support research.",
+ "price_min": "14.0",
+ "price_max": "14.0",
+ "images": "media/rohm-labs-ventolin-9-6mg-0.jpg",
+ "collections": "orals, rohm-labs-orals"
+}

@@ -1,0 +1,419 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "black",
+          "name": "Black",
+          "color": "#000000"
+        },
+        {
+          "slug": "cyan-bluish-gray",
+          "name": "Cyan Bluish Gray",
+          "color": "#abb8c3"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "pale-pink",
+          "name": "Pale Pink",
+          "color": "#f78da7"
+        },
+        {
+          "slug": "vivid-red",
+          "name": "Vivid Red",
+          "color": "#cf2e2e"
+        },
+        {
+          "slug": "luminous-vivid-orange",
+          "name": "Luminous Vivid Orange",
+          "color": "#ff6900"
+        },
+        {
+          "slug": "luminous-vivid-amber",
+          "name": "Luminous Vivid Amber",
+          "color": "#fcb900"
+        },
+        {
+          "slug": "light-green-cyan",
+          "name": "Light Green Cyan",
+          "color": "#7bdcb5"
+        },
+        {
+          "slug": "vivid-green-cyan",
+          "name": "Vivid Green Cyan",
+          "color": "#00d084"
+        },
+        {
+          "slug": "pale-cyan-blue",
+          "name": "Pale Cyan Blue",
+          "color": "#8ed1fc"
+        },
+        {
+          "slug": "vivid-cyan-blue",
+          "name": "Vivid Cyan Blue",
+          "color": "#0693e3"
+        },
+        {
+          "slug": "vivid-purple",
+          "name": "Vivid Purple",
+          "color": "#9b51e0"
+        },
+        {
+          "slug": "ba-colors-primary",
+          "name": "Ba Colors Primary",
+          "color": "#2563eb"
+        },
+        {
+          "slug": "ba-colors-secondary",
+          "name": "Ba Colors Secondary",
+          "color": "#54595F"
+        },
+        {
+          "slug": "ba-colors-text",
+          "name": "Ba Colors Text",
+          "color": "#7A7A7A"
+        },
+        {
+          "slug": "ba-colors-accent",
+          "name": "Ba Colors Accent",
+          "color": "#61CE70"
+        },
+        {
+          "slug": "moderncart-background-color",
+          "name": "Moderncart Background Color",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "moderncart-background-color-light",
+          "name": "Moderncart Background Color Light",
+          "color": "#FFFFFF12"
+        },
+        {
+          "slug": "moderncart-highlight-color",
+          "name": "Moderncart Highlight Color",
+          "color": "#10B981"
+        },
+        {
+          "slug": "moderncart-highlight-color-light",
+          "name": "Moderncart Highlight Color Light",
+          "color": "#10B98112"
+        },
+        {
+          "slug": "moderncart-header-background-color",
+          "name": "Moderncart Header Background Color",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "moderncart-header-background-color-light",
+          "name": "Moderncart Header Background Color Light",
+          "color": "#FFFFFF12"
+        },
+        {
+          "slug": "moderncart-quantity-background-color",
+          "name": "Moderncart Quantity Background Color",
+          "color": "#EAEFF3"
+        },
+        {
+          "slug": "moderncart-quantity-background-color-light",
+          "name": "Moderncart Quantity Background Color Light",
+          "color": "#EAEFF312"
+        },
+        {
+          "slug": "moderncart-floating-icon-color",
+          "name": "Moderncart Floating Icon Color",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "moderncart-floating-icon-color-light",
+          "name": "Moderncart Floating Icon Color Light",
+          "color": "#FFFFFF12"
+        },
+        {
+          "slug": "moderncart-floating-count-text-color",
+          "name": "Moderncart Floating Count Text Color",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "moderncart-floating-count-text-color-light",
+          "name": "Moderncart Floating Count Text Color Light",
+          "color": "#FFFFFF12"
+        },
+        {
+          "slug": "moderncart-floating-count-bg-color",
+          "name": "Moderncart Floating Count Bg Color",
+          "color": "#10B981"
+        },
+        {
+          "slug": "moderncart-floating-count-bg-color-light",
+          "name": "Moderncart Floating Count Bg Color Light",
+          "color": "#10B98112"
+        },
+        {
+          "slug": "moderncart-floating-icon-bg-color",
+          "name": "Moderncart Floating Icon Bg Color",
+          "color": "#02c549"
+        },
+        {
+          "slug": "moderncart-floating-icon-bg-color-light",
+          "name": "Moderncart Floating Icon Bg Color Light",
+          "color": "#02c54912"
+        },
+        {
+          "slug": "moderncart-primary-color",
+          "name": "Moderncart Primary Color",
+          "color": "#02c549"
+        },
+        {
+          "slug": "moderncart-primary-color-light",
+          "name": "Moderncart Primary Color Light",
+          "color": "#02c54912"
+        },
+        {
+          "slug": "moderncart-heading-color",
+          "name": "Moderncart Heading Color",
+          "color": "#1F2937"
+        },
+        {
+          "slug": "moderncart-heading-color-light",
+          "name": "Moderncart Heading Color Light",
+          "color": "#1F293712"
+        },
+        {
+          "slug": "moderncart-body-color",
+          "name": "Moderncart Body Color",
+          "color": "#374151"
+        },
+        {
+          "slug": "moderncart-body-color-light",
+          "name": "Moderncart Body Color Light",
+          "color": "#37415112"
+        },
+        {
+          "slug": "zakra-color-1",
+          "name": "Zakra Color 1",
+          "color": "#eaf3fb"
+        },
+        {
+          "slug": "zakra-color-2",
+          "name": "Zakra Color 2",
+          "color": "#bfdcf3"
+        },
+        {
+          "slug": "zakra-color-3",
+          "name": "Zakra Color 3",
+          "color": "#94c4eb"
+        },
+        {
+          "slug": "zakra-color-4",
+          "name": "Zakra Color 4",
+          "color": "#6aace2"
+        },
+        {
+          "slug": "zakra-color-5",
+          "name": "Zakra Color 5",
+          "color": "#257bc1"
+        },
+        {
+          "slug": "zakra-color-6",
+          "name": "Zakra Color 6",
+          "color": "#1d6096"
+        },
+        {
+          "slug": "zakra-color-7",
+          "name": "Zakra Color 7",
+          "color": "#15446b"
+        },
+        {
+          "slug": "zakra-color-8",
+          "name": "Zakra Color 8",
+          "color": "#0c2941"
+        },
+        {
+          "slug": "zakra-color-9",
+          "name": "Zakra Color 9",
+          "color": "#040e16"
+        },
+        {
+          "slug": "source-brand",
+          "name": "Source brand",
+          "color": "#B89B5E"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontSizes": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "size": "13px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "14",
+          "name": "14",
+          "size": "14px"
+        },
+        {
+          "slug": "15",
+          "name": "15",
+          "size": "15px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "18",
+          "name": "18",
+          "size": "18px"
+        },
+        {
+          "slug": "20",
+          "name": "20",
+          "size": "20px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "30",
+          "name": "30",
+          "size": "30px"
+        },
+        {
+          "slug": "36",
+          "name": "36",
+          "size": "36px"
+        },
+        {
+          "slug": "60",
+          "name": "60",
+          "size": "60px"
+        },
+        {
+          "slug": "source-body",
+          "name": "Source body",
+          "size": "15px"
+        }
+      ],
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Lato",
+          "fontFamily": "\"Lato\""
+        },
+        {
+          "slug": "display",
+          "name": "Playfair Display",
+          "fontFamily": "\"Playfair Display\""
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1170px",
+      "wideSize": "1170px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "4",
+          "name": "4",
+          "size": "4px"
+        },
+        {
+          "slug": "8",
+          "name": "8",
+          "size": "8px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "32",
+          "name": "32",
+          "size": "32px"
+        },
+        {
+          "slug": "48",
+          "name": "48",
+          "size": "48px"
+        },
+        {
+          "slug": "64",
+          "name": "64",
+          "size": "64px"
+        },
+        {
+          "slug": "96",
+          "name": "96",
+          "size": "96px"
+        }
+      ]
+    },
+    "custom": {
+      "radii": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "2xl": "24px",
+        "pill": "999px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontFamily": "\"Lato\"",
+      "fontSize": "15px",
+      "lineHeight": "1.8"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|24"
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-tangerine-cartridge",
+ "slug": "buy-tangerine-cartridge",
+ "template": "single-product",
+ "title": "Buy Tangerine Cartridge",
+ "meta_description": "",
+ "price_min": "36.0",
+ "price_max": "36.0",
+ "images": "media/buy-tangerine-cartridge-0.png",
+ "collections": "vape-disposables"
+}

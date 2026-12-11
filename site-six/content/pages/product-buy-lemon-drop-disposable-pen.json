@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-lemon-drop-disposable-pen",
+ "slug": "buy-lemon-drop-disposable-pen",
+ "template": "single-product",
+ "title": "Buy Lemon Drop Disposable Pen",
+ "meta_description": "",
+ "price_min": "56.0",
+ "price_max": "56.0",
+ "images": "media/buy-lemon-drop-disposable-pen-0.png",
+ "collections": "vape-disposables, moon-chocolate-bar"
+}

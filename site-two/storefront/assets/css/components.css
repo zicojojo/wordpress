@@ -1,0 +1,16 @@
+.site-header { background: var(--wp--preset--color--white); color: var(--wp--preset--color--black); }
+.site-footer { background: var(--wp--preset--color--black); color: var(--wp--preset--color--white); }
+.site-footer :focus-visible { outline-color: var(--wp--preset--color--white); }
+.wp-block-site-title a { text-decoration: none; }
+.site-header .wp-block-site-title { font-size: var(--type-20); }
+.product-card { height: 100%; padding: var(--space-16); border-radius: var(--radius-lg); background: var(--wp--preset--color--white); }
+.product-card .wp-block-post-title { margin-block: var(--space-16); font-size: var(--type-20); }
+.product-card img { width: 100%; object-fit: contain; aspect-ratio: 1; }
+:where(.wp-block-button__link, .wp-block-search__button, .woocommerce a.button, .woocommerce button.button, .woocommerce input.button) { padding: var(--space-12) var(--space-24); border-radius: var(--radius-sm); background: var(--wp--preset--color--black); color: var(--wp--preset--color--white); }
+:where(.wp-block-search__input, input.input-text, select, textarea) { padding: var(--space-12); border-radius: var(--radius-sm); }
+.category-rail a { display: block; padding: var(--space-12) var(--space-16); border-radius: var(--radius-pill); background: var(--zakra-color-1); color: var(--wp--preset--color--black); }
+.category-rail a:hover { background: var(--zakra-color-2); }
+.woocommerce-notices-wrapper:empty { display: none; }
+:where(.woocommerce-error, .woocommerce-info, .woocommerce-message) { padding: var(--space-16); border-radius: var(--radius-sm); }
+:where(.woocommerce-error, .woocommerce-info, .woocommerce-message) a { text-decoration: underline; }
+:where(.woocommerce table, .wp-block-table) { max-width: 100%; overflow-x: auto; }

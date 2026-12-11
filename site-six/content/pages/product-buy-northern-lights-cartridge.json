@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-northern-lights-cartridge",
+ "slug": "buy-northern-lights-cartridge",
+ "template": "single-product",
+ "title": "Buy Northern Lights Cartridge",
+ "meta_description": "",
+ "price_min": "39.3",
+ "price_max": "65.5",
+ "images": "media/buy-northern-lights-cartridge-0.png, media/buy-northern-lights-cartridge-1.png, media/buy-northern-lights-cartridge-2.png, media/buy-northern-lights-cartridge-3.png",
+ "collections": "buy-disposable-vape-pen, vape-disposables"
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/psilocybe-mexicana-mushrooms",
+ "slug": "psilocybe-mexicana-mushrooms",
+ "template": "single-product",
+ "title": "Psilocybe Mexicana Mushrooms",
+ "meta_description": "Psilocybe Mexicana Mushrooms holds a legendary place in mushroom culture because of its long history and connection to traditional Mesoamerican practices.",
+ "price_min": "175.0",
+ "price_max": "175.0",
+ "images": "media/psilocybe-mexicana-mushrooms-0.jpeg",
+ "collections": "magic-mushrooms-to-buy"
+}

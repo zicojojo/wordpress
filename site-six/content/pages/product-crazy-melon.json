@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/crazy-melon",
+ "slug": "crazy-melon",
+ "template": "single-product",
+ "title": "Crazy Melon",
+ "meta_description": "Buy Geek Bar Pulse Crazy Melon. If you\u2019re craving a unique and refreshing vaping experience, the Geek Bar Pulse Crazy Melon is the perfect choice. This prem",
+ "price_min": "26.0",
+ "price_max": "44.0",
+ "images": "media/crazy-melon-0.png, media/crazy-melon-1.png",
+ "collections": "geek-bar-pulse, vape-disposables"
+}

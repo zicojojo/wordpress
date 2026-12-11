@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-gmo-vape-pen",
+ "slug": "buy-gmo-vape-pen",
+ "template": "single-product",
+ "title": "Buy GMO Vape Pen",
+ "meta_description": "",
+ "price_min": "21.0",
+ "price_max": "21.0",
+ "images": "media/buy-gmo-vape-pen-0.png, media/buy-gmo-vape-pen-1.png, media/buy-gmo-vape-pen-2.png",
+ "collections": "vape-disposables"
+}

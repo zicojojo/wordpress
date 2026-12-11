@@ -1,0 +1,8 @@
+{
+ "kind": "page",
+ "path": "/",
+ "slug": "home",
+ "template": "front-page",
+ "title": "Home",
+ "meta_description": ""
+}

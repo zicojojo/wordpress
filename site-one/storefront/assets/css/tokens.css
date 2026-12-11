@@ -1,0 +1,51 @@
+:root {
+  /* Brand and site */
+  --brand: #0757f3;
+  --site-bg: #ffffff;
+  --site-text: #000000;
+
+  /* Secondary and muted */
+  --secondary: #ffffff;
+  --site-muted: #525252;
+
+  /* Base and secondary fills */
+  --site-fill-base: #f5f5f5;
+  --site-fill-secondary: #f0f0f0;
+
+  /* Thumbnail and hover fills */
+  --site-fill-thumbnail: #f2f2f2;
+  --site-fill-hover: #e8e8e8;
+
+  /* Site borders */
+  --site-border-base: #d6d6d6;
+  --site-border-soft: #e0e0e0;
+
+  /* Header */
+  --header-bg: #ffffff;
+  --header-text: #000000;
+  --header-border: rgba(0,0,0,.2);
+
+  /* Announcement */
+  --announcement-bg: #0757f3;
+  --announcement-text: #ffffff;
+
+  /* Footer background and text */
+  --footer-bg: #000000;
+  --footer-text: #ffffff;
+
+  /* Footer secondary text */
+  --footer-cl3: rgba(255,255,255,.7);
+  --footer-cl2: rgba(255,255,255,.43);
+
+  /* Footer overlay and hover */
+  --footer-white10: rgba(255,255,255,.1);
+  --footer-hover: #0757f3;
+
+  /* Footer field background and text */
+  --footer-field-bg: #ffffff;
+  --footer-field-text: #000000;
+
+  /* Footer field border and placeholder */
+  --footer-field-border: rgba(0,0,0,.12);
+  --footer-field-placeholder: rgba(0,0,0,.35);
+}

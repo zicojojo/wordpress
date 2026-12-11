@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/miami-mint",
+ "slug": "miami-mint",
+ "template": "single-product",
+ "title": "Miami Mint",
+ "meta_description": "Miami vape. With its flawless integration of taste and innovation, the Miami Mint Geek Bar Pulse 15000 Disposable Vape establishes a new benchmark for dispo",
+ "price_min": "24.0",
+ "price_max": "34.0",
+ "images": "media/miami-mint-0.png, media/miami-mint-1.png",
+ "collections": "geek-bar-pulse, uncategorized"
+}

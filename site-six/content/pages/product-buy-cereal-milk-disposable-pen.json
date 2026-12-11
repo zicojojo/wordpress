@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-cereal-milk-disposable-pen",
+ "slug": "buy-cereal-milk-disposable-pen",
+ "template": "single-product",
+ "title": "Buy Cereal Milk Disposable Pen",
+ "meta_description": "",
+ "price_min": "16.1",
+ "price_max": "23.0",
+ "images": "media/buy-cereal-milk-disposable-pen-0.png",
+ "collections": "vape-disposables"
+}

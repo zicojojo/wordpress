@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/hygen-pharma-tb500-peptide",
+ "slug": "hygen-pharma-tb500-peptide",
+ "template": "single-product",
+ "title": "Hygen Pharma TB500 peptide 5mg",
+ "meta_description": "Hygen Pharma TB500 Peptide is a research-grade compound studied for cellular repair, tissue recovery, inflammation support, and enhanced healing response pathways.",
+ "price_min": "29.99",
+ "price_max": "29.99",
+ "images": "media/hygen-pharma-tb500-peptide-0.jpg, media/hygen-pharma-tb500-peptide-1.jpg",
+ "collections": "anti-aging-longevity"
+}

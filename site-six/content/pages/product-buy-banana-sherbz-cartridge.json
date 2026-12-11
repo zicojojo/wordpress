@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-banana-sherbz-cartridge",
+ "slug": "buy-banana-sherbz-cartridge",
+ "template": "single-product",
+ "title": "Buy Banana Sherbz Cartridge",
+ "meta_description": "",
+ "price_min": "49.0",
+ "price_max": "49.0",
+ "images": "media/buy-banana-sherbz-cartridge-0.jpeg",
+ "collections": "vape-disposables"
+}

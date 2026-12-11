@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-tropicana-cookies-cartridge",
+ "slug": "buy-tropicana-cookies-cartridge",
+ "template": "single-product",
+ "title": "Buy Tropicana Cookies Cartridge",
+ "meta_description": "",
+ "price_min": "21.0",
+ "price_max": "21.0",
+ "images": "media/buy-tropicana-cookies-cartridge-0.png, media/buy-tropicana-cookies-cartridge-1.png, media/buy-tropicana-cookies-cartridge-2.png, media/buy-tropicana-cookies-cartridge-3.png",
+ "collections": "vape-disposables"
+}

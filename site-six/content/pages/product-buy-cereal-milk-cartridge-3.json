@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-cereal-milk-cartridge-3",
+ "slug": "buy-cereal-milk-cartridge-3",
+ "template": "single-product",
+ "title": "Buy Cereal Milk Cartridge",
+ "meta_description": "",
+ "price_min": "22.0",
+ "price_max": "22.0",
+ "images": "media/buy-cereal-milk-cartridge-3-0.jpeg",
+ "collections": "vape-disposables"
+}

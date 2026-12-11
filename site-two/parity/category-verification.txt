@@ -1,0 +1,1 @@
+Success: 2048 product category assignments match CSV; removed 1213 automatic default assignments from source-uncategorized products.

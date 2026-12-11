@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-blue-z-disposable-pen",
+ "slug": "buy-blue-z-disposable-pen",
+ "template": "single-product",
+ "title": "Buy Blue Z Disposable Pen",
+ "meta_description": "",
+ "price_min": "45.0",
+ "price_max": "45.0",
+ "images": "media/buy-blue-z-disposable-pen-0.jpeg",
+ "collections": "dmt-products, vape-disposables"
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/frozen-strawberry",
+ "slug": "frozen-strawberry",
+ "template": "single-product",
+ "title": "Frozen Strawberry",
+ "meta_description": "Buy frozen strawberry geek bar pulse are you looking for a refreshing yet fruity vape flavor? The Geek Bar Pulse Frozen Strawberry is the ultimate choice",
+ "price_min": "29.0",
+ "price_max": "43.0",
+ "images": "media/frozen-strawberry-0.png, media/frozen-strawberry-1.png",
+ "collections": "geek-bar-pulse"
+}

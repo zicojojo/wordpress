@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-trainwreck-cartridge",
+ "slug": "buy-trainwreck-cartridge",
+ "template": "single-product",
+ "title": "Buy Trainwreck Cartridge",
+ "meta_description": "",
+ "price_min": "21.3",
+ "price_max": "35.5",
+ "images": "media/buy-trainwreck-cartridge-0.png, media/buy-trainwreck-cartridge-1.png, media/buy-trainwreck-cartridge-2.png, media/buy-trainwreck-cartridge-3.png",
+ "collections": "buy-dmt-vapes, vape-disposables"
+}

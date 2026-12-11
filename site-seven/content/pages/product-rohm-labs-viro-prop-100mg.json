@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-viro-prop-100mg",
+ "slug": "rohm-labs-viro-prop-100mg",
+ "template": "single-product",
+ "title": "Rohm Labs Viro-Prop 100mg Injection",
+ "meta_description": "Rohm Labs Viro-Prop 100mg is a research-grade Testosterone Propionate injection examined for rapid androgen response and strength modelling.",
+ "price_min": "25.0",
+ "price_max": "25.0",
+ "images": "media/rohm-labs-viro-prop-100mg-0.jpg",
+ "collections": "injectable-oils, rohm-labs-injectables"
+}

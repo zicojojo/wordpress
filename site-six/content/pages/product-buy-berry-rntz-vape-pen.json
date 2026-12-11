@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-berry-rntz-vape-pen",
+ "slug": "buy-berry-rntz-vape-pen",
+ "template": "single-product",
+ "title": "Buy Berry RNTZ Vape Pen",
+ "meta_description": "Buy Berry RNTZ Vape Pen is a premium disposable vape designed for users seeking smooth vapor production, rich berry flavor, and convenient portability",
+ "price_min": "25.0",
+ "price_max": "25.0",
+ "images": "media/buy-berry-rntz-vape-pen-0.png, media/buy-berry-rntz-vape-pen-1.png, media/buy-berry-rntz-vape-pen-2.png",
+ "collections": "vape-disposables, geek-bar-pulse-x"
+}

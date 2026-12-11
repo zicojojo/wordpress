@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-mda-online",
+ "slug": "buy-mda-online",
+ "template": "single-product",
+ "title": "Buy MDA Online",
+ "meta_description": "",
+ "price_min": "225.0",
+ "price_max": "225.0",
+ "images": "media/buy-mda-online-0.jpg",
+ "collections": "dmt-products, mdma-for-sale-online"
+}

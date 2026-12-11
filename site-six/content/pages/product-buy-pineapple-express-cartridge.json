@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-pineapple-express-cartridge",
+ "slug": "buy-pineapple-express-cartridge",
+ "template": "single-product",
+ "title": "Buy Pineapple Express Cartridge",
+ "meta_description": "",
+ "price_min": "30.0",
+ "price_max": "30.0",
+ "images": "media/buy-pineapple-express-cartridge-0.jpeg",
+ "collections": "vape-disposables"
+}

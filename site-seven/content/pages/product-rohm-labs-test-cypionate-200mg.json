@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-test-cypionate-200mg",
+ "slug": "rohm-labs-test-cypionate-200mg",
+ "template": "single-product",
+ "title": "Rohm Labs Test Cypionate 200mg Injection",
+ "meta_description": "Rohm Labs Test Cypionate 200mg is a research-grade injectable oil examined for long-acting androgen response, strength modelling, and muscle mass maintenance in controlled laboratory environments.",
+ "price_min": "40.0",
+ "price_max": "40.0",
+ "images": "media/rohm-labs-test-cypionate-200mg-0.jpg",
+ "collections": "injectable-oils, rohm-labs-injectables"
+}

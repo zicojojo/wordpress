@@ -1,0 +1,37 @@
+name: __SITE__
+services:
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_DATABASE: wp
+      MARIADB_USER: wp
+      MARIADB_PASSWORD: wp
+      MARIADB_ROOT_PASSWORD: root
+    volumes: [dbdata:/var/lib/mysql]
+  wp:
+    image: wordpress:php8.3-apache
+    depends_on: [db]
+    ports: ["__PORT__:80"]
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wp
+      WORDPRESS_DEBUG: 1
+    volumes:
+      - ./storefront:/var/www/html/wp-content/themes/__SITE__
+      - wpdata:/var/www/html
+  cli:
+    image: wordpress:cli
+    depends_on: [wp]
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wp
+    volumes:
+      - ./storefront:/var/www/html/wp-content/themes/__SITE__
+      - wpdata:/var/www/html
+    entrypoint: wp
+volumes: { dbdata: {}, wpdata: {} }

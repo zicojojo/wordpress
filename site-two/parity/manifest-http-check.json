@@ -1,0 +1,275 @@
+[
+  {
+    "path": "/about",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/cart",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/checkout",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/contact",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/faqs",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/my-account",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/shop",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/alibarbar",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/chacha",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/coils",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/geek-bar",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-b5000",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-bar-plus-s3-pods",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-bar",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-bar-plus",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-goat",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-hot",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-king",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-legend",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-max",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-moon",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/iget-xxl",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/ingot",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/ingot-9000",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/mr-elf-12mg",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/mods",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/pandora",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/pods",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/snus-pouch",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/swags",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/pulse-9000",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/tanks",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/waka",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/uncategorized",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/waka-smash",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/wave",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  },
+  {
+    "path": "/product-category/yoone",
+    "status": 200,
+    "mainCount": 1,
+    "h1Count": 1,
+    "phpError": false
+  }
+]

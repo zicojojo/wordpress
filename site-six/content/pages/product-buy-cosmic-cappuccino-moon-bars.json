@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-cosmic-cappuccino-moon-bars",
+ "slug": "buy-cosmic-cappuccino-moon-bars",
+ "template": "single-product",
+ "title": "Buy Cosmic Cappuccino Moon Bars",
+ "meta_description": "Buy Cosmic Cappuccino Moon Bars combines rich cappuccino flavor with a potent chocolate edible experience designed for relaxation and long-lasting.",
+ "price_min": "20.0",
+ "price_max": "20.0",
+ "images": "media/buy-cosmic-cappuccino-moon-bars-0.jpg",
+ "collections": "moon-chocolate-bar, vape-disposables"
+}

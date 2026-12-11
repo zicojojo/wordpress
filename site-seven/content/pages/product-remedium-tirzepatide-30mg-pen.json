@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/remedium-tirzepatide-30mg-pen",
+ "slug": "remedium-tirzepatide-30mg-pen",
+ "template": "single-product",
+ "title": "Remedium Tirzepatide 30mg Pen",
+ "meta_description": "Remedium Tirzepatide 30mg Pen is a dual GLP-1 and GIP receptor peptide examined for metabolic signalling, appetite-regulation research, and glucose-response modelling.",
+ "price_min": "140.0",
+ "price_max": "140.0",
+ "images": "media/remedium-tirzepatide-30mg-pen-0.jpg",
+ "collections": "fatloss-weight-management"
+}

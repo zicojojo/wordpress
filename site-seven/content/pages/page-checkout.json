@@ -1,0 +1,8 @@
+{
+ "kind": "page",
+ "path": "/checkout",
+ "slug": "checkout",
+ "template": "page-checkout",
+ "title": "Checkout",
+ "meta_description": ""
+}

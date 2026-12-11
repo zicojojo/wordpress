@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-banana-nut-bread-disposable-pen",
+ "slug": "buy-banana-nut-bread-disposable-pen",
+ "template": "single-product",
+ "title": "Buy Banana Nut Bread Disposable Pen",
+ "meta_description": "",
+ "price_min": "50.0",
+ "price_max": "50.0",
+ "images": "media/buy-banana-nut-bread-disposable-pen-0.png",
+ "collections": "vape-disposables, vapes-disposable"
+}

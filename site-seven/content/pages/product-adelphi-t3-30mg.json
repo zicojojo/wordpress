@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/adelphi-t3-30mg",
+ "slug": "adelphi-t3-30mg",
+ "template": "single-product",
+ "title": "Adelphi T3 30mg",
+ "meta_description": "Adelphi T3 30mg \u2013 thyroid hormone support for faster metabolism and enhanced fat-burning.",
+ "price_min": "30.0",
+ "price_max": "30.0",
+ "images": "media/adelphi-t3-30mg-0.jpg",
+ "collections": "adelphi-orals, orals"
+}

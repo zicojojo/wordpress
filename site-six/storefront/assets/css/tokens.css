@@ -1,0 +1,131 @@
+/*
+ * Extracted source variables and site.config.json tokens.
+ * Source: https://dmtvapesforsale.com
+ * All config properties are represented below, including empty values.
+ */
+:root {
+  --wp-block-synced-color: #7a00df;
+  --wp-editor-canvas-background: #ddd;
+  --wp-admin-theme-color: #3858e9;
+  --wp-admin-theme-color-darker-10: #2145e6;
+  --wp-admin-theme-color-darker-20: #183ad6;
+  --font-body: 42px;
+
+  --wp--preset--color--black: #000000;
+  --wp--preset--color--cyan-bluish-gray: #abb8c3;
+  --wp--preset--color--white: #ffffff;
+  --wp--preset--color--pale-pink: #f78da7;
+  --wp--preset--color--vivid-red: #cf2e2e;
+  --wp--preset--color--luminous-vivid-orange: #ff6900;
+  --wp--preset--color--luminous-vivid-amber: #fcb900;
+  --wp--preset--color--light-green-cyan: #7bdcb5;
+  --wp--preset--color--vivid-green-cyan: #00d084;
+  --wp--preset--color--pale-cyan-blue: #8ed1fc;
+  --wp--preset--color--vivid-cyan-blue: #0693e3;
+  --wp--preset--color--vivid-purple: #9b51e0;
+  --wp--preset--color--primary: #07070d;
+  --wp--preset--color--secondary: #d26e4b;
+  --wp--preset--color--success: #499f03;
+  --wp--preset--color--alert: #8c0202;
+  --primary-color: #07070d;
+  --fs-color-primary: #07070d;
+  --fs-color-secondary: #d26e4b;
+  --fs-color-success: #499f03;
+  --fs-color-alert: #8c0202;
+  --fs-experimental-link-color: #030335;
+  --fs-experimental-link-color-hover: #0a0a0a;
+  --tooltip-color: #ffffff;
+  --tooltip-bg-color: #000000;
+
+  --token-brand: ;
+  --token-secondary: #ffffff;
+  --token-site-bg: rgb(10, 11, 13);
+  --token-site-text: rgb(243, 244, 246);
+  --token-site-muted: ;
+  --token-fill-base: ;
+  --token-fill-secondary: ;
+  --token-fill-thumbnail: ;
+  --token-fill-hover: ;
+  --token-border-base: ;
+  --token-border-soft: ;
+  --token-header-bg: #ffffff;
+  --token-header-text: #000000;
+  --token-header-border: ;
+  --token-header-hover: #000000;
+  --token-announcement-bg: ;
+  --token-announcement-text: #ffffff;
+  --token-footer-bg: #000000;
+  --token-footer-text: #ffffff;
+  --token-footer-cl3: ;
+  --token-footer-cl2: ;
+  --token-footer-white10: ;
+  --token-footer-hover: ;
+  --token-footer-field-bg: #ffffff;
+  --token-footer-field-text: #000000;
+  --token-footer-field-border: ;
+  --token-footer-field-placeholder: ;
+  --token-card-border: ;
+  --token-card-hover-shadow: ;
+  --token-hero-bg: ;
+  --token-hero-eyebrow: ;
+  --token-tile-placeholder: ;
+  --token-thumb-placeholder: ;
+  --token-avatar-1: ;
+  --token-avatar-2: ;
+  --token-avatar-3: ;
+  --token-avatar-4: ;
+  --token-avatar-5: ;
+  --token-avatar-text: ;
+  --token-rating: ;
+  --token-whatsapp: ;
+  --token-whatsapp-hover: ;
+  --token-font-body: Inter, system-ui, sans-serif;
+
+  --token-type-12: 12px;
+  --token-type-14: 14px;
+  --token-type-15: 15px;
+  --token-type-16: 16px;
+  --token-type-18: 18px;
+  --token-type-20: 20px;
+  --token-type-24: 24px;
+  --token-type-30: 30px;
+  --token-type-36: 36px;
+  --token-type-60: 60px;
+
+  --token-space-4: 4px;
+  --token-space-8: 8px;
+  --token-space-12: 12px;
+  --token-space-16: 16px;
+  --token-space-24: 24px;
+  --token-space-32: 32px;
+  --token-space-48: 48px;
+  --token-space-64: 64px;
+  --token-space-96: 96px;
+
+  --token-content-max: 1280px;
+  --token-shell-max: 1920px;
+
+  --token-radius-sm: 6px;
+  --token-radius-md: 8px;
+  --token-radius-lg: 12px;
+  --token-radius-xl: 16px;
+  --token-radius-2xl: 24px;
+  --token-radius-pill: 999px;
+}
+
+/* Extracted but unassigned hex values, retained by frequency. */
+/* #a855f7 x29 */
+/* #ffffff x26 */
+/* #7c3aed x22 */
+/* #c084fc x10 */
+/* #8b5cf6 x9 */
+/* #5b21b6 x9 */
+/* #faf5ff x7 */
+/* #0a0a0a x5 */
+/* #3b167d x5 */
+/* #07070d x3 */
+/* #f3e8ff x3 */
+/* #6d28d9 x3 */
+/* #313131 x2 */
+/* #00d084 x2 */
+/* #0693e3 x2 */

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-bubba-kush-cartridge",
+ "slug": "buy-bubba-kush-cartridge",
+ "template": "single-product",
+ "title": "Buy Bubba Kush Cartridge",
+ "meta_description": "",
+ "price_min": "28.0",
+ "price_max": "40.0",
+ "images": "media/buy-bubba-kush-cartridge-0.png",
+ "collections": "vape-disposables"
+}

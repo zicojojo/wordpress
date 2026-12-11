@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-chemdawg-cartridge",
+ "slug": "buy-chemdawg-cartridge",
+ "template": "single-product",
+ "title": "Buy Chemdawg Cartridge",
+ "meta_description": "",
+ "price_min": "19.0",
+ "price_max": "19.0",
+ "images": "media/buy-chemdawg-cartridge-0.png, media/buy-chemdawg-cartridge-1.png, media/buy-chemdawg-cartridge-2.png, media/buy-chemdawg-cartridge-3.png",
+ "collections": "buy-dmt-vapes, vape-disposables"
+}

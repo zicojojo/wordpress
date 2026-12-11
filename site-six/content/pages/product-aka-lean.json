@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/aka-lean",
+ "slug": "aka-lean",
+ "template": "single-product",
+ "title": "AKA LEAN",
+ "meta_description": "AKA Lean is a brand name that has been used for various liquid products. Because there is no single standardized formulation associated with the name",
+ "price_min": "190.0",
+ "price_max": "190.0",
+ "images": "media/aka-lean-0.png, media/aka-lean-1.png",
+ "collections": "codeine-lean-for-sale, other-products, vape-disposables"
+}

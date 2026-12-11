@@ -1,0 +1,8 @@
+{
+ "kind": "page",
+ "path": "/my-account",
+ "slug": "my-account",
+ "template": "page-my-account",
+ "title": "My account",
+ "meta_description": ""
+}

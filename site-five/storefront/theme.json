@@ -1,0 +1,251 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "shopify-chat-bg-color",
+          "name": "Shopify Chat Bg Color",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "slug": "nmSignUpFormSubTitleColor",
+          "name": "Nmsignupformsubtitlecolor",
+          "color": "#000000"
+        },
+        {
+          "slug": "shopify-chat-accent-text-color",
+          "name": "Shopify Chat Accent Text Color",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "slug": "lxs-rating-icon-color",
+          "name": "Lxs Rating Icon Color",
+          "color": "#EBBF20"
+        },
+        {
+          "slug": "nmSignUpFormPrivacyColor",
+          "name": "Nmsignupformprivacycolor",
+          "color": "#6a6a6a"
+        },
+        {
+          "slug": "nmSignUpFormProductNameColor",
+          "name": "Nmsignupformproductnamecolor",
+          "color": "#000000"
+        },
+        {
+          "slug": "nmSignUpFormTitleColor",
+          "name": "Nmsignupformtitlecolor",
+          "color": "#000000"
+        },
+        {
+          "slug": "shopify-chat-accent-bg-color",
+          "name": "Shopify Chat Accent Bg Color",
+          "color": "rgb(0, 0, 0)"
+        },
+        {
+          "slug": "nmSignUpFormDividerColor",
+          "name": "Nmsignupformdividercolor",
+          "color": "#e1e1e1"
+        },
+        {
+          "slug": "payment-terms-background-color",
+          "name": "Payment Terms Background Color",
+          "color": "rgb(239 236 236)"
+        },
+        {
+          "slug": "shopify-chat-text-color",
+          "name": "Shopify Chat Text Color",
+          "color": "rgb(0, 0, 0)"
+        },
+        {
+          "slug": "gradient-background",
+          "name": "Gradient Background",
+          "color": "#efecec"
+        },
+        {
+          "slug": "site-background",
+          "name": "Site Background",
+          "color": "rgb(239, 236, 236)"
+        },
+        {
+          "slug": "site-foreground",
+          "name": "Site Foreground",
+          "color": "rgba(37, 37, 37, 0.75)"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontSizes": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "size": "16px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "14",
+          "name": "14",
+          "size": "14px"
+        },
+        {
+          "slug": "15",
+          "name": "15",
+          "size": "15px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "18",
+          "name": "18",
+          "size": "18px"
+        },
+        {
+          "slug": "20",
+          "name": "20",
+          "size": "20px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "30",
+          "name": "30",
+          "size": "30px"
+        },
+        {
+          "slug": "36",
+          "name": "36",
+          "size": "36px"
+        },
+        {
+          "slug": "60",
+          "name": "60",
+          "size": "60px"
+        }
+      ],
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "fontFamily": "Inter, sans-serif"
+        },
+        {
+          "slug": "heading",
+          "name": "Heading",
+          "fontFamily": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1300px",
+      "wideSize": "1920px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "4",
+          "name": "4",
+          "size": "4px"
+        },
+        {
+          "slug": "8",
+          "name": "8",
+          "size": "8px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "32",
+          "name": "32",
+          "size": "32px"
+        },
+        {
+          "slug": "48",
+          "name": "48",
+          "size": "48px"
+        },
+        {
+          "slug": "64",
+          "name": "64",
+          "size": "64px"
+        },
+        {
+          "slug": "96",
+          "name": "96",
+          "size": "96px"
+        }
+      ]
+    },
+    "custom": {
+      "radii": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "2xl": "24px",
+        "pill": "999px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "rgb(239, 236, 236)",
+      "text": "rgba(37, 37, 37, 0.75)"
+    },
+    "typography": {
+      "fontSize": "16px",
+      "fontFamily": "Inter, sans-serif",
+      "lineHeight": "28.8px"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|24"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-berry-rntz-all-in-one-vape-pen",
+ "slug": "buy-berry-rntz-all-in-one-vape-pen",
+ "template": "single-product",
+ "title": "Buy Berry RNTZ All-In-One Vape Pen",
+ "meta_description": "",
+ "price_min": "80.0",
+ "price_max": "80.0",
+ "images": "media/buy-berry-rntz-all-in-one-vape-pen-0.png, media/buy-berry-rntz-all-in-one-vape-pen-1.png, media/buy-berry-rntz-all-in-one-vape-pen-2.png, media/buy-berry-rntz-all-in-one-vape-pen-3.png",
+ "collections": "vape-disposables"
+}

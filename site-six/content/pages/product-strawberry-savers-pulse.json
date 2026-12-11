@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/strawberry-savers-pulse",
+ "slug": "strawberry-savers-pulse",
+ "template": "single-product",
+ "title": "Strawberry Savers | Pulse",
+ "meta_description": "Buy strawnerry cr\u00e8me savers, sweet, juicy, and smooth. The Geek Bar Pulse Strawberry Savers provides classic flavor, with a fresh twist. Perfect for all-day",
+ "price_min": "21.0",
+ "price_max": "39.0",
+ "images": "media/strawberry-savers-pulse-0.png, media/strawberry-savers-pulse-1.png",
+ "collections": "geek-bar-pulse"
+}

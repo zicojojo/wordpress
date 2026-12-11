@@ -1,0 +1,256 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Site background",
+          "color": "rgb(10, 11, 13)"
+        },
+        {
+          "slug": "text",
+          "name": "Site text",
+          "color": "rgb(243, 244, 246)"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "black",
+          "name": "Black",
+          "color": "#000000"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#07070d"
+        },
+        {
+          "slug": "secondary",
+          "name": "Secondary",
+          "color": "#d26e4b"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#499f03"
+        },
+        {
+          "slug": "alert",
+          "name": "Alert",
+          "color": "#8c0202"
+        },
+        {
+          "slug": "link",
+          "name": "Link",
+          "color": "#030335"
+        },
+        {
+          "slug": "link-hover",
+          "name": "Link hover",
+          "color": "#0a0a0a"
+        },
+        {
+          "slug": "violet",
+          "name": "Violet",
+          "color": "#a855f7"
+        },
+        {
+          "slug": "violet-deep",
+          "name": "Violet deep",
+          "color": "#7c3aed"
+        },
+        {
+          "slug": "violet-pale",
+          "name": "Violet pale",
+          "color": "#c084fc"
+        },
+        {
+          "slug": "violet-soft",
+          "name": "Violet soft",
+          "color": "#f3e8ff"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontSizes": [
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "14",
+          "name": "14",
+          "size": "14px"
+        },
+        {
+          "slug": "15",
+          "name": "15",
+          "size": "15px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "18",
+          "name": "18",
+          "size": "18px"
+        },
+        {
+          "slug": "20",
+          "name": "20",
+          "size": "20px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "30",
+          "name": "30",
+          "size": "30px"
+        },
+        {
+          "slug": "36",
+          "name": "36",
+          "size": "36px"
+        },
+        {
+          "slug": "60",
+          "name": "60",
+          "size": "60px"
+        }
+      ],
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Inter",
+          "fontFamily": "Inter, system-ui, sans-serif"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1280px",
+      "wideSize": "1920px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "4",
+          "name": "4",
+          "size": "4px"
+        },
+        {
+          "slug": "8",
+          "name": "8",
+          "size": "8px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "32",
+          "name": "32",
+          "size": "32px"
+        },
+        {
+          "slug": "48",
+          "name": "48",
+          "size": "48px"
+        },
+        {
+          "slug": "64",
+          "name": "64",
+          "size": "64px"
+        },
+        {
+          "slug": "96",
+          "name": "96",
+          "size": "96px"
+        }
+      ]
+    },
+    "custom": {
+      "radii": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "2xl": "24px",
+        "pill": "999px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|text"
+    },
+    "typography": {
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "1.6"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|24"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var:preset|color|violet"
+        },
+        "typography": {
+          "textDecoration": "none"
+        },
+        ":hover": {
+          "color": {
+            "text": "var:preset|color|violet-pale"
+          }
+        }
+      }
+    }
+  },
+  "customTemplates": [
+    {
+      "name": "page-my-account",
+      "title": "My account",
+      "slug": "page-my-account"
+    }
+  ],
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-gg-4-disposable-pen",
+ "slug": "buy-gg-4-disposable-pen",
+ "template": "single-product",
+ "title": "Buy GG #4 Disposable Pen",
+ "meta_description": "",
+ "price_min": "20.0",
+ "price_max": "20.0",
+ "images": "media/buy-gg-4-disposable-pen-0.png",
+ "collections": "dmt-products, vape-disposables"
+}

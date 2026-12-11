@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-blueberry-watermelon",
+ "slug": "buy-blueberry-watermelon",
+ "template": "single-product",
+ "title": "Buy Blueberry Watermelon",
+ "meta_description": "Buy geek bar pulse blueberry watermelon In the ever-evolving world of vaping, finding a flavor that hits all the right notes can be a challenge. Enter the",
+ "price_min": "20.0",
+ "price_max": "20.0",
+ "images": "media/buy-blueberry-watermelon-0.png, media/buy-blueberry-watermelon-1.png",
+ "collections": "geek-bar-pulse"
+}

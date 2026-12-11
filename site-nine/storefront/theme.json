@@ -1,0 +1,411 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "zakra-color-8",
+          "name": "Zakra Color 8",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "zakra-color-4",
+          "name": "Zakra Color 4",
+          "color": "#FAFEF6"
+        },
+        {
+          "slug": "vivid-purple",
+          "name": "Vivid Purple",
+          "color": "#9b51e0"
+        },
+        {
+          "slug": "e-global-color-zakracolor7",
+          "name": "E Global Color Zakracolor7",
+          "color": "#858585"
+        },
+        {
+          "slug": "pale-pink",
+          "name": "Pale Pink",
+          "color": "#f78da7"
+        },
+        {
+          "slug": "zakra-color-7",
+          "name": "Zakra Color 7",
+          "color": "#858585"
+        },
+        {
+          "slug": "cyan-bluish-gray",
+          "name": "Cyan Bluish Gray",
+          "color": "#abb8c3"
+        },
+        {
+          "slug": "zakra-color-2",
+          "name": "Zakra Color 2",
+          "color": "#1f7f49"
+        },
+        {
+          "slug": "zakra-color-9",
+          "name": "Zakra Color 9",
+          "color": "#BDBDBD"
+        },
+        {
+          "slug": "zakra-color-3",
+          "name": "Zakra Color 3",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "vivid-green-cyan",
+          "name": "Vivid Green Cyan",
+          "color": "#00d084"
+        },
+        {
+          "slug": "zakra-color-6",
+          "name": "Zakra Color 6",
+          "color": "#141614"
+        },
+        {
+          "slug": "e-global-color-zakracolor1",
+          "name": "E Global Color Zakracolor1",
+          "color": "#4CAF50"
+        },
+        {
+          "slug": "ba-colors-accent",
+          "name": "Ba Colors Accent",
+          "color": "#61CE70"
+        },
+        {
+          "slug": "zakra-color-9",
+          "name": "Zakra Color 9",
+          "color": "#BDBDBD"
+        },
+        {
+          "slug": "zakra-color-2",
+          "name": "Zakra Color 2",
+          "color": "#1f7f49"
+        },
+        {
+          "slug": "luminous-vivid-orange",
+          "name": "Luminous Vivid Orange",
+          "color": "#ff6900"
+        },
+        {
+          "slug": "zakra-color-1",
+          "name": "Zakra Color 1",
+          "color": "#4CAF50"
+        },
+        {
+          "slug": "zakra-color-6",
+          "name": "Zakra Color 6",
+          "color": "#141614"
+        },
+        {
+          "slug": "swiper-theme-color",
+          "name": "Swiper Theme Color",
+          "color": "#007aff"
+        },
+        {
+          "slug": "ba-colors-text",
+          "name": "Ba Colors Text",
+          "color": "#7A7A7A"
+        },
+        {
+          "slug": "zakra-color-5",
+          "name": "Zakra Color 5",
+          "color": "#000504"
+        },
+        {
+          "slug": "e-global-color-zakracolor4",
+          "name": "E Global Color Zakracolor4",
+          "color": "#FAFEF6"
+        },
+        {
+          "slug": "ba-colors-primary",
+          "name": "Ba Colors Primary",
+          "color": "#2563eb"
+        },
+        {
+          "slug": "vivid-cyan-blue",
+          "name": "Vivid Cyan Blue",
+          "color": "#0693e3"
+        },
+        {
+          "slug": "e-global-color-zakracolor9",
+          "name": "E Global Color Zakracolor9",
+          "color": "#BDBDBD"
+        },
+        {
+          "slug": "pale-cyan-blue",
+          "name": "Pale Cyan Blue",
+          "color": "#8ed1fc"
+        },
+        {
+          "slug": "e-global-color-zakracolor8",
+          "name": "E Global Color Zakracolor8",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "e-global-color-zakracolor2",
+          "name": "E Global Color Zakracolor2",
+          "color": "#1f7f49"
+        },
+        {
+          "slug": "zakra-color-5",
+          "name": "Zakra Color 5",
+          "color": "#000504"
+        },
+        {
+          "slug": "luminous-vivid-amber",
+          "name": "Luminous Vivid Amber",
+          "color": "#fcb900"
+        },
+        {
+          "slug": "e-global-color-zakracolor6",
+          "name": "E Global Color Zakracolor6",
+          "color": "#141614"
+        },
+        {
+          "slug": "ba-colors-secondary",
+          "name": "Ba Colors Secondary",
+          "color": "#54595F"
+        },
+        {
+          "slug": "e-global-color-zakracolor3",
+          "name": "E Global Color Zakracolor3",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "vivid-red",
+          "name": "Vivid Red",
+          "color": "#cf2e2e"
+        },
+        {
+          "slug": "light-green-cyan",
+          "name": "Light Green Cyan",
+          "color": "#7bdcb5"
+        },
+        {
+          "slug": "zakra-color-7",
+          "name": "Zakra Color 7",
+          "color": "#858585"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "zakra-color-1",
+          "name": "Zakra Color 1",
+          "color": "#4CAF50"
+        },
+        {
+          "slug": "black",
+          "name": "Black",
+          "color": "#000000"
+        },
+        {
+          "slug": "zakra-color-8",
+          "name": "Zakra Color 8",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "e-global-color-zakracolor5",
+          "name": "E Global Color Zakracolor5",
+          "color": "#000504"
+        },
+        {
+          "slug": "zakra-color-3",
+          "name": "Zakra Color 3",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "zakra-color-4",
+          "name": "Zakra Color 4",
+          "color": "#FAFEF6"
+        },
+        {
+          "slug": "site-background",
+          "name": "Site Background",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "slug": "site-foreground",
+          "name": "Site Foreground",
+          "color": "rgb(60, 63, 66)"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontSizes": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "size": "13.32px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "14",
+          "name": "14",
+          "size": "14px"
+        },
+        {
+          "slug": "15",
+          "name": "15",
+          "size": "15px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "18",
+          "name": "18",
+          "size": "18px"
+        },
+        {
+          "slug": "20",
+          "name": "20",
+          "size": "20px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "30",
+          "name": "30",
+          "size": "30px"
+        },
+        {
+          "slug": "36",
+          "name": "36",
+          "size": "36px"
+        },
+        {
+          "slug": "60",
+          "name": "60",
+          "size": "60px"
+        }
+      ],
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "fontFamily": "Poppins"
+        },
+        {
+          "slug": "heading",
+          "name": "Heading",
+          "fontFamily": "Roboto, sans-serif"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1170px",
+      "wideSize": "1920px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "4",
+          "name": "4",
+          "size": "4px"
+        },
+        {
+          "slug": "8",
+          "name": "8",
+          "size": "8px"
+        },
+        {
+          "slug": "12",
+          "name": "12",
+          "size": "12px"
+        },
+        {
+          "slug": "16",
+          "name": "16",
+          "size": "16px"
+        },
+        {
+          "slug": "24",
+          "name": "24",
+          "size": "24px"
+        },
+        {
+          "slug": "32",
+          "name": "32",
+          "size": "32px"
+        },
+        {
+          "slug": "48",
+          "name": "48",
+          "size": "48px"
+        },
+        {
+          "slug": "64",
+          "name": "64",
+          "size": "64px"
+        },
+        {
+          "slug": "96",
+          "name": "96",
+          "size": "96px"
+        }
+      ]
+    },
+    "custom": {
+      "radii": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "2xl": "24px",
+        "pill": "999px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "rgb(255, 255, 255)",
+      "text": "rgb(60, 63, 66)"
+    },
+    "typography": {
+      "fontSize": "13.32px",
+      "fontFamily": "Poppins",
+      "lineHeight": "23.976px"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|24"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "Roboto, sans-serif"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

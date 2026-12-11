@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/juicy-peach-ice",
+ "slug": "juicy-peach-ice",
+ "template": "single-product",
+ "title": "Juicy Peach Ice",
+ "meta_description": "Juicy peach ice. Are you ready to tantalize your taste buds with a flavor-packed vape experience? The Geek Bar Pulse Juicy Peach Ice is here to redefine you",
+ "price_min": "26.0",
+ "price_max": "26.0",
+ "images": "media/juicy-peach-ice-0.png",
+ "collections": "geek-bar-pulse"
+}

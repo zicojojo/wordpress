@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "home",
+    "title": "Home",
+    "content": ""
+  },
+  {
+    "slug": "shop",
+    "title": "Shop",
+    "content": ""
+  },
+  {
+    "slug": "cart",
+    "title": "Cart",
+    "content": "[woocommerce_cart]"
+  },
+  {
+    "slug": "checkout",
+    "title": "Checkout",
+    "content": "[woocommerce_checkout]"
+  },
+  {
+    "slug": "my-account",
+    "title": "My account",
+    "content": "[woocommerce_my_account]"
+  }
+]

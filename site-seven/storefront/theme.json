@@ -1,0 +1,99 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "navy", "name": "Navy", "color": "#0f2837" },
+        { "slug": "navy-deep", "name": "Navy deep", "color": "#0f283c" },
+        { "slug": "ink", "name": "Ink", "color": "#111111" },
+        { "slug": "gold", "name": "Gold", "color": "#e9bd5d" },
+        { "slug": "gold-deep", "name": "Gold deep", "color": "#a77b24" },
+        { "slug": "gold-soft", "name": "Gold soft", "color": "#f3cd76" },
+        { "slug": "cream", "name": "Cream", "color": "#f5e6b3" },
+        { "slug": "line", "name": "Line", "color": "#dddddd" },
+        { "slug": "surface", "name": "Surface", "color": "#f8f9fa" },
+        { "slug": "white", "name": "White", "color": "#ffffff" },
+        { "slug": "muted", "name": "Muted", "color": "#444444" },
+        { "slug": "trust", "name": "Trustpilot", "color": "#00b67a" },
+        { "slug": "warning", "name": "Warning", "color": "#F7B538" },
+        { "slug": "error", "name": "Error", "color": "#B80F0A" },
+        { "slug": "info", "name": "Info", "color": "#1E3ED9" },
+        { "slug": "success", "name": "Success", "color": "#198754" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "fontSizes": [
+        { "slug": "12", "name": "12", "size": "12px" },
+        { "slug": "14", "name": "14", "size": "14px" },
+        { "slug": "15", "name": "15", "size": "15px" },
+        { "slug": "16", "name": "16", "size": "16px" },
+        { "slug": "18", "name": "18", "size": "18px" },
+        { "slug": "20", "name": "20", "size": "20px" },
+        { "slug": "24", "name": "24", "size": "24px" },
+        { "slug": "30", "name": "30", "size": "30px" },
+        { "slug": "36", "name": "36", "size": "36px" },
+        { "slug": "60", "name": "60", "size": "60px" }
+      ],
+      "fontFamilies": [
+        { "slug": "body", "name": "Albert Sans", "fontFamily": "\"Albert Sans\", system-ui, sans-serif" }
+      ]
+    },
+    "layout": {
+      "contentSize": "1280px",
+      "wideSize": "1920px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "4", "name": "4", "size": "4px" },
+        { "slug": "8", "name": "8", "size": "8px" },
+        { "slug": "12", "name": "12", "size": "12px" },
+        { "slug": "16", "name": "16", "size": "16px" },
+        { "slug": "24", "name": "24", "size": "24px" },
+        { "slug": "32", "name": "32", "size": "32px" },
+        { "slug": "48", "name": "48", "size": "48px" },
+        { "slug": "64", "name": "64", "size": "64px" },
+        { "slug": "96", "name": "96", "size": "96px" }
+      ]
+    },
+    "custom": {
+      "radii": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "2xl": "24px",
+        "pill": "999px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|white",
+      "text": "var:preset|color|ink"
+    },
+    "typography": {
+      "fontFamily": "\"Albert Sans\", system-ui, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "1.6"
+    },
+    "spacing": {
+      "blockGap": "0"
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "var:preset|color|navy" },
+        "typography": { "textDecoration": "none" },
+        ":hover": { "color": { "text": "var:preset|color|gold-deep" } }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ]
+}

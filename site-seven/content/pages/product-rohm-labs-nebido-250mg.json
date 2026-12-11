@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-nebido-250mg",
+ "slug": "rohm-labs-nebido-250mg",
+ "template": "single-product",
+ "title": "Rohm Labs Nebido 250mg",
+ "meta_description": "Rohm Labs Nebido 250mg is a research-grade injectable oil examined for long-duration androgen release and hormone stability modelling.",
+ "price_min": "40.0",
+ "price_max": "40.0",
+ "images": "media/rohm-labs-nebido-250mg-0.jpg",
+ "collections": "injectable-oils, rohm-labs-injectables"
+}

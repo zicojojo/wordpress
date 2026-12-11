@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-garlic-cookies-vape-pen",
+ "slug": "buy-garlic-cookies-vape-pen",
+ "template": "single-product",
+ "title": "Buy Garlic Cookies Vape Pen",
+ "meta_description": "",
+ "price_min": "26.0",
+ "price_max": "26.0",
+ "images": "media/buy-garlic-cookies-vape-pen-0.png, media/buy-garlic-cookies-vape-pen-1.png, media/buy-garlic-cookies-vape-pen-2.png",
+ "collections": "buy-disposable-vape-pen, vape-disposables"
+}

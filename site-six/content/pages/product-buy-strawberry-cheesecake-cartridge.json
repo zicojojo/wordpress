@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-strawberry-cheesecake-cartridge",
+ "slug": "buy-strawberry-cheesecake-cartridge",
+ "template": "single-product",
+ "title": "Buy Strawberry Cheesecake Cartridge",
+ "meta_description": "",
+ "price_min": "39.0",
+ "price_max": "39.0",
+ "images": "media/buy-strawberry-cheesecake-cartridge-0.png, media/buy-strawberry-cheesecake-cartridge-1.png, media/buy-strawberry-cheesecake-cartridge-2.png, media/buy-strawberry-cheesecake-cartridge-3.png",
+ "collections": "vape-disposables, uncategorized"
+}

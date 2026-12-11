@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/sleepers-10mg",
+ "slug": "sleepers-10mg",
+ "template": "single-product",
+ "title": "Sleepers 10mg",
+ "meta_description": "Sleepers 10mg are pharmaceutical-grade tablets listed for sleep-onset and recovery research. Detailed compound information is provided only via private enquiry.",
+ "price_min": "40.0",
+ "price_max": "40.0",
+ "images": "media/sleepers-10mg-0.jpg",
+ "collections": "orals, sexual-well-being"
+}

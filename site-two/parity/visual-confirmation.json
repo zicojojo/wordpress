@@ -1,0 +1,149 @@
+[
+  {
+    "width": 1440,
+    "path": "/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [],
+    "buttonColor": null,
+    "sections": [
+      {
+        "name": "source-hero",
+        "y": 0,
+        "h": 1050
+      },
+      {
+        "name": "source-intro source-text",
+        "y": 1050,
+        "h": 313
+      },
+      {
+        "name": "source-brands",
+        "y": 1363,
+        "h": 350
+      },
+      {
+        "name": "source-reviews",
+        "y": 1713,
+        "h": 677
+      },
+      {
+        "name": "source-about",
+        "y": 2390,
+        "h": 698
+      },
+      {
+        "name": "source-end source-text",
+        "y": 3088,
+        "h": 482
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "path": "/shop/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [],
+    "buttonColor": "rgb(184, 155, 94)",
+    "sections": []
+  },
+  {
+    "width": 1440,
+    "path": "/product/10-pack-iget-bar-pro-10000-puffs/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [],
+    "buttonColor": "rgb(184, 155, 94)",
+    "sections": []
+  },
+  {
+    "width": 1440,
+    "path": "/cart/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [
+      "http://localhost:8081/wp-content/uploads/2026/12/iget-moon-vape-5000-puff-peach-apple-ice-0-300x300.jpg"
+    ],
+    "buttonColor": "rgb(50, 55, 60)",
+    "sections": []
+  },
+  {
+    "thumbnailStatus": 200
+  },
+  {
+    "width": 390,
+    "path": "/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [],
+    "buttonColor": null,
+    "sections": [
+      {
+        "name": "source-hero",
+        "y": 0,
+        "h": 1050
+      },
+      {
+        "name": "source-intro source-text",
+        "y": 950,
+        "h": 866
+      },
+      {
+        "name": "source-brands",
+        "y": 1816,
+        "h": 270
+      },
+      {
+        "name": "source-reviews",
+        "y": 2086,
+        "h": 651
+      },
+      {
+        "name": "source-about",
+        "y": 2737,
+        "h": 1248
+      },
+      {
+        "name": "source-end source-text",
+        "y": 3985,
+        "h": 1033
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "path": "/shop/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [],
+    "buttonColor": "rgb(184, 155, 94)",
+    "sections": []
+  },
+  {
+    "width": 390,
+    "path": "/product/10-pack-iget-bar-pro-10000-puffs/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [],
+    "buttonColor": "rgb(184, 155, 94)",
+    "sections": []
+  },
+  {
+    "width": 390,
+    "path": "/cart/",
+    "h1": 1,
+    "overflow": false,
+    "broken": [
+      "http://localhost:8081/wp-content/uploads/2026/12/iget-moon-vape-5000-puff-peach-apple-ice-0-300x300.jpg"
+    ],
+    "buttonColor": "rgb(50, 55, 60)",
+    "sections": []
+  },
+  {
+    "thumbnailStatus": 200
+  },
+  {
+    "responsiveImageFollowup": "All cart images decoded after hydration; flagged thumbnail HTTP 200 and valid 300x300 JPEG."
+  }
+]

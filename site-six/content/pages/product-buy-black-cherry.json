@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-black-cherry",
+ "slug": "buy-black-cherry",
+ "template": "single-product",
+ "title": "Buy Black Cherry",
+ "meta_description": "Buy Black Cherry Geek Bar Pulse. It offers a striking vaping experience. With a rich black cherry flavor, this disposable vape is ideal for those seeking an",
+ "price_min": "27.0",
+ "price_max": "27.0",
+ "images": "media/buy-black-cherry-0.png, media/buy-black-cherry-1.png",
+ "collections": "geek-bar-pulse, vape-disposables"
+}

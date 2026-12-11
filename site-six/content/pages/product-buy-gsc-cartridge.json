@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-gsc-cartridge",
+ "slug": "buy-gsc-cartridge",
+ "template": "single-product",
+ "title": "Buy GSC Cartridge",
+ "meta_description": "",
+ "price_min": "34.0",
+ "price_max": "34.0",
+ "images": "media/buy-gsc-cartridge-0.png, media/buy-gsc-cartridge-1.png, media/buy-gsc-cartridge-2.png, media/buy-gsc-cartridge-3.png",
+ "collections": "vape-disposables"
+}

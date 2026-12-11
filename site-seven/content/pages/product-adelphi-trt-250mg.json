@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/adelphi-trt-250mg",
+ "slug": "adelphi-trt-250mg",
+ "template": "single-product",
+ "title": "Adelphi TRT 250mg",
+ "meta_description": "Adelphi TRT 250mg is a long-acting research testosterone containing Testosterone Undecanoate, studied for stable hormonal modelling, consistent release duration, and hormone replacement simulation. For laboratory use only.",
+ "price_min": "34.99",
+ "price_max": "34.99",
+ "images": "media/adelphi-trt-250mg-0.jpg",
+ "collections": "adelphi-oils, injectable-oils"
+}

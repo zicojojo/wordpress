@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-rip-blend-200mg",
+ "slug": "rohm-labs-rip-blend-200mg",
+ "template": "single-product",
+ "title": "Rohm Labs Rip Blend 200mg",
+ "meta_description": "Rohm Labs Rip Blend 200mg is a research-grade injectable blend examined for fat-loss modelling, muscle preservation, and cutting-phase research.",
+ "price_min": "45.0",
+ "price_max": "45.0",
+ "images": "media/rohm-labs-rip-blend-200mg-0.jpg",
+ "collections": "injectable-oils, rohm-labs-injectables"
+}

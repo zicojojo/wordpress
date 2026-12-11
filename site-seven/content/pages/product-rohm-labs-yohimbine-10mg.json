@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-yohimbine-10mg",
+ "slug": "rohm-labs-yohimbine-10mg",
+ "template": "single-product",
+ "title": "Rohm Labs Yohimbine 10mg",
+ "meta_description": "Rohm Labs Yohimbine 10mg is a research-grade oral compound examined for fat-loss modelling and adrenergic-response studies.",
+ "price_min": "35.0",
+ "price_max": "35.0",
+ "images": "media/rohm-labs-yohimbine-10mg-0.jpg",
+ "collections": "orals, rohm-labs-orals"
+}

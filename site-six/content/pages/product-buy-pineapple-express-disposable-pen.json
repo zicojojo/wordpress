@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-pineapple-express-disposable-pen",
+ "slug": "buy-pineapple-express-disposable-pen",
+ "template": "single-product",
+ "title": "Buy Pineapple Express Disposable Pen",
+ "meta_description": "",
+ "price_min": "60.0",
+ "price_max": "60.0",
+ "images": "media/buy-pineapple-express-disposable-pen-0.jpeg",
+ "collections": "dmt-products, vape-disposables"
+}

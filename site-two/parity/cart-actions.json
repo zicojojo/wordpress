@@ -1,0 +1,55 @@
+{
+  "cartHydrated": true,
+  "quantityUpdate": true,
+  "invalidCouponFeedback": true,
+  "checkoutFields": [
+    {
+      "id": "email",
+      "name": "Email address"
+    },
+    {
+      "id": "billing-first_name",
+      "name": "First name"
+    },
+    {
+      "id": "billing-last_name",
+      "name": "Last name"
+    },
+    {
+      "id": "billing-address_1",
+      "name": "Address"
+    },
+    {
+      "id": "billing-address_2",
+      "name": "Apartment, suite, etc."
+    },
+    {
+      "id": "billing-city",
+      "name": "Suburb"
+    },
+    {
+      "id": "billing-postcode",
+      "name": "Postcode"
+    },
+    {
+      "id": "billing-phone",
+      "name": "Phone (optional)"
+    },
+    {
+      "id": "checkbox-control-0",
+      "name": "Add a note to your order"
+    },
+    {
+      "id": "wp-block-search__input-2",
+      "name": "Search"
+    }
+  ],
+  "emailValidation": true,
+  "paymentsNotConfigured": true,
+  "emptyCartText": "Your cart is empty\nReturn to shop\nNew in store\nALIBARBAR INGOT 9000 PUFF – STRAWBERRY LYCHEE\n$44.95\nAdd to cart\niGET MOON VAPE 5000 PUFF – WATERMELON ICE\n$44.95\nAdd to cart\niGET MOON VAPE 5000 PUFF – PINEAPPLE KIWI ICE\n$44.95\nAdd to cart\niGET MOON VAPE 5000 PUFF – PEACH APPLE ICE\n$44.95\nAdd to cart\n\nCart\n\nSearch\nalibarbar33\n33 products\nchacha20\n20 products\ncoils8\n8 products\ngeek-bar15\n15 products\niget6\n6 products\niget-b500026\n26 products\niget-bar63\n63 products\niget-bar-plus27\n27 products\niget-bar-plus-s3-pods4\n4 products\niget-goat22\n22 products\niget-hot39\n39 products\niget-king26\n26 products\niget-legend32\n32 products\niget-max6\n6 products\niget-moon6\n6 products\niget-xxl36\n36 products\ningot17\n17 products\ningot-900017\n17 products\nmods2\n2 products\nmr-elf-12mg12\n12 products\npandora13\n13 products\npods12\n12 products\npulse-900015\n15 products\nsnus-pouch12\n12 products\nswags7\n7 products\ntanks7\n7 products\nUncategorized384\n384 products\nwaka36\n36 products\nwaka-smash36\n36 products\nwave12\n12 products\nyoone32\n32 products",
+  "removeItem": true,
+  "skipLinkFocused": true,
+  "mobileMenuOpened": true,
+  "mobileMenuClosed": true,
+  "jsErrors": []
+}

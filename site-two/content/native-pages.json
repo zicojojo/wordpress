@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "home",
+    "title": "Home",
+    "content": ""
+  },
+  {
+    "slug": "about",
+    "title": "About",
+    "content": "<!-- wp:heading --><h2 class=\"wp-block-heading\">About Us – Online Vape Shop Australia</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>Online Vape Shop Australia shares information about vaping devices, terminology, industry developments and Australian regulations. Its stated purpose is to help readers find clear information and make informed decisions.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">Our Mission</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The site covers device features, potential health risks and the legal requirements affecting vaping products in Australia.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">What You Will Find on Our Website</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>Topics include disposable devices, vape kits, pod systems, e-liquids, product comparisons, vaping terminology, health awareness and industry updates.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">Our Commitment to Trust and Transparency</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The source site encourages readers to consult qualified healthcare professionals for medical advice and official Australian government sources for current legal requirements. It acknowledges that vaping is not risk-free and nicotine can cause dependence.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">Our Vision</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The stated aim is to make vaping information easier to understand, with an emphasis on awareness, education and responsible decisions.</p><!-- /wp:paragraph -->"
+  },
+  {
+    "slug": "contact",
+    "title": "Contact",
+    "content": "<!-- wp:heading --><h2 class=\"wp-block-heading\">Keep In Touch</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p><a href=\"mailto:info@onlinevapestoreaustralia.com\">info@onlinevapestoreaustralia.com</a></p><!-- /wp:paragraph -->"
+  },
+  {
+    "slug": "faqs",
+    "title": "FAQ’s",
+    "content": ""
+  }
+]

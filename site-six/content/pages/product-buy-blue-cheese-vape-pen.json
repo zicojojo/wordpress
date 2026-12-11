@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-blue-cheese-vape-pen",
+ "slug": "buy-blue-cheese-vape-pen",
+ "template": "single-product",
+ "title": "Buy Blue Cheese Vape Pen",
+ "meta_description": "",
+ "price_min": "21.0",
+ "price_max": "35.0",
+ "images": "media/buy-blue-cheese-vape-pen-0.png, media/buy-blue-cheese-vape-pen-1.png, media/buy-blue-cheese-vape-pen-2.png",
+ "collections": "vape-disposables"
+}

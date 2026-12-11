@@ -1,0 +1,195 @@
+{
+ "verified_rows": 19,
+ "records": [
+  {
+   "row": 1,
+   "kind": "page",
+   "slug": "home",
+   "path": "/",
+   "template": "front-page",
+   "verified": true,
+   "entity_id": 1,
+   "url": "http://localhost:8087/"
+  },
+  {
+   "row": 2,
+   "kind": "page",
+   "slug": "shop",
+   "path": "/shop",
+   "template": "archive-product",
+   "verified": true,
+   "entity_id": 2,
+   "url": "http://localhost:8087/shop"
+  },
+  {
+   "row": 3,
+   "kind": "page",
+   "slug": "cart",
+   "path": "/cart",
+   "template": "page-cart",
+   "verified": true,
+   "entity_id": 3,
+   "url": "http://localhost:8087/cart"
+  },
+  {
+   "row": 4,
+   "kind": "page",
+   "slug": "checkout",
+   "path": "/checkout",
+   "template": "page-checkout",
+   "verified": true,
+   "entity_id": 4,
+   "url": "http://localhost:8087/checkout"
+  },
+  {
+   "row": 5,
+   "kind": "product",
+   "slug": "synedica-barbie-klow-where-to-buy-synedica-barbie-klow-alluvi-hgh-pens-for-sale-alluvi-retatrutida-price-alluvi-retatrutida-prices-barbie-klow-100mg-synedica-bpc-157-injection-pen-buy-retatruti",
+   "path": "/product/synedica-barbie-klow-where-to-buy-synedica-barbie-klow-alluvi-hgh-pens-for-sale-alluvi-retatrutida-price-alluvi-retatrutida-prices-barbie-klow-100mg-synedica-bpc-157-injection-pen-buy-retatruti",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 5,
+   "url": "http://localhost:8087/product/synedica-barbie-klow-where-to-buy-synedica-barbie-klow-alluvi-hgh-pens-for-sale-alluvi-retatrutida-price-alluvi-retatrutida-prices-barbie-klow-100mg-synedica-bpc-157-injection-pen-buy-retatruti"
+  },
+  {
+   "row": 6,
+   "kind": "product",
+   "slug": "synedica-klow-skin",
+   "path": "/product/synedica-klow-skin",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 6,
+   "url": "http://localhost:8087/product/synedica-klow-skin"
+  },
+  {
+   "row": 7,
+   "kind": "product",
+   "slug": "synedica-pen",
+   "path": "/product/synedica-pen",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 7,
+   "url": "http://localhost:8087/product/synedica-pen"
+  },
+  {
+   "row": 8,
+   "kind": "product",
+   "slug": "buy-synedica-pen",
+   "path": "/product/buy-synedica-pen",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 8,
+   "url": "http://localhost:8087/product/buy-synedica-pen"
+  },
+  {
+   "row": 9,
+   "kind": "product",
+   "slug": "buy-synedica",
+   "path": "/product/buy-synedica",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 9,
+   "url": "http://localhost:8087/product/buy-synedica"
+  },
+  {
+   "row": 10,
+   "kind": "product",
+   "slug": "synedica-brand",
+   "path": "/product/synedica-brand",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 10,
+   "url": "http://localhost:8087/product/synedica-brand"
+  },
+  {
+   "row": 11,
+   "kind": "product",
+   "slug": "synedica-glow-pen",
+   "path": "/product/synedica-glow-pen",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 11,
+   "url": "http://localhost:8087/product/synedica-glow-pen"
+  },
+  {
+   "row": 12,
+   "kind": "product",
+   "slug": "synedica-trt-hcg-injection-pen-kit",
+   "path": "/product/synedica-trt-hcg-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 12,
+   "url": "http://localhost:8087/product/synedica-trt-hcg-injection-pen-kit"
+  },
+  {
+   "row": 13,
+   "kind": "product",
+   "slug": "synedica-tirzepatide-40mg-injection-pen-kit",
+   "path": "/product/synedica-tirzepatide-40mg-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 13,
+   "url": "http://localhost:8087/product/synedica-tirzepatide-40mg-injection-pen-kit"
+  },
+  {
+   "row": 14,
+   "kind": "product",
+   "slug": "synedica-somatotropin-hgh-120iu-injection-pen-kit",
+   "path": "/product/synedica-somatotropin-hgh-120iu-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 14,
+   "url": "http://localhost:8087/product/synedica-somatotropin-hgh-120iu-injection-pen-kit"
+  },
+  {
+   "row": 15,
+   "kind": "product",
+   "slug": "synedica-semaglutide-8mg-injection-pen-kit",
+   "path": "/product/synedica-semaglutide-8mg-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 15,
+   "url": "http://localhost:8087/product/synedica-semaglutide-8mg-injection-pen-kit"
+  },
+  {
+   "row": 16,
+   "kind": "product",
+   "slug": "synedica-retatrutide-40mg-injection-pen-kit",
+   "path": "/product/synedica-retatrutide-40mg-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 16,
+   "url": "http://localhost:8087/product/synedica-retatrutide-40mg-injection-pen-kit"
+  },
+  {
+   "row": 17,
+   "kind": "product",
+   "slug": "syndica-melanotan-2-nasal-spray-20mg-10ml",
+   "path": "/product/syndica-melanotan-2-nasal-spray-20mg-10ml",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 17,
+   "url": "http://localhost:8087/product/syndica-melanotan-2-nasal-spray-20mg-10ml"
+  },
+  {
+   "row": 18,
+   "kind": "product",
+   "slug": "syndica-bpc157-tb500-40mg-injection-pen-kit",
+   "path": "/product/syndica-bpc157-tb500-40mg-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 18,
+   "url": "http://localhost:8087/product/syndica-bpc157-tb500-40mg-injection-pen-kit"
+  },
+  {
+   "row": 19,
+   "kind": "product",
+   "slug": "synedica-biotin-40mg-injection-pen-kit",
+   "path": "/product/synedica-biotin-40mg-injection-pen-kit",
+   "template": "single-product",
+   "verified": true,
+   "entity_id": 19,
+   "url": "http://localhost:8087/product/synedica-biotin-40mg-injection-pen-kit"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-nn-dmt",
+ "slug": "buy-nn-dmt",
+ "template": "single-product",
+ "title": "Buy N,N-DMT",
+ "meta_description": "N,N-DMT (N,N-Dimethyltryptamine) is a naturally occurring psychedelic compound found in various plants and trace amounts in mammals.",
+ "price_min": "133.0",
+ "price_max": "133.0",
+ "images": "media/buy-nn-dmt-0.png",
+ "collections": "dmt-products, vape-disposables"
+}

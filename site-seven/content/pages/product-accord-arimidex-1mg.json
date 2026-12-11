@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/accord-arimidex-1mg",
+ "slug": "accord-arimidex-1mg",
+ "template": "single-product",
+ "title": "Accord Arimidex 1mg &#8211; Anastrozole",
+ "meta_description": "Accord Arimidex 1mg is a research-grade aromatase inhibitor examined for estrogen reduction, gynecomastia prevention, and hormonal balance modelling in laboratory environments.",
+ "price_min": "30.0",
+ "price_max": "30.0",
+ "images": "media/accord-arimidex-1mg-0.jpg",
+ "collections": "anti-estrogen-post-cycle-section, orals"
+}

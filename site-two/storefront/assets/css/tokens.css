@@ -1,0 +1,77 @@
+:root {
+  --wp--preset--color--black: #000000;
+  --wp--preset--color--cyan-bluish-gray: #abb8c3;
+  --wp--preset--color--white: #ffffff;
+  --wp--preset--color--pale-pink: #f78da7;
+  --wp--preset--color--vivid-red: #cf2e2e;
+  --wp--preset--color--luminous-vivid-orange: #ff6900;
+  --wp--preset--color--luminous-vivid-amber: #fcb900;
+  --wp--preset--color--light-green-cyan: #7bdcb5;
+  --wp--preset--color--vivid-green-cyan: #00d084;
+  --wp--preset--color--pale-cyan-blue: #8ed1fc;
+  --wp--preset--color--vivid-cyan-blue: #0693e3;
+  --wp--preset--color--vivid-purple: #9b51e0;
+  --font-body: 13px;
+  --ba-colors-primary: #2563eb;
+  --ba-colors-secondary: #54595F;
+  --ba-colors-text: #7A7A7A;
+  --ba-colors-accent: #61CE70;
+  --moderncart-background-color: #FFFFFF;
+  --moderncart-background-color-light: #FFFFFF12;
+  --moderncart-highlight-color: #10B981;
+  --moderncart-highlight-color-light: #10B98112;
+  --moderncart-header-background-color: #FFFFFF;
+  --moderncart-header-background-color-light: #FFFFFF12;
+  --moderncart-quantity-background-color: #EAEFF3;
+  --moderncart-quantity-background-color-light: #EAEFF312;
+  --moderncart-floating-icon-color: #FFFFFF;
+  --moderncart-floating-icon-color-light: #FFFFFF12;
+  --moderncart-floating-count-text-color: #FFFFFF;
+  --moderncart-floating-count-text-color-light: #FFFFFF12;
+  --moderncart-floating-count-bg-color: #10B981;
+  --moderncart-floating-count-bg-color-light: #10B98112;
+  --moderncart-floating-icon-bg-color: #02c549;
+  --moderncart-floating-icon-bg-color-light: #02c54912;
+  --moderncart-primary-color: #02c549;
+  --moderncart-primary-color-light: #02c54912;
+  --moderncart-heading-color: #1F2937;
+  --moderncart-heading-color-light: #1F293712;
+  --moderncart-body-color: #374151;
+  --moderncart-body-color-light: #37415112;
+  --zakra-color-1: #eaf3fb;
+  --zakra-color-2: #bfdcf3;
+  --zakra-color-3: #94c4eb;
+  --zakra-color-4: #6aace2;
+  --zakra-color-5: #257bc1;
+  --zakra-color-6: #1d6096;
+  --zakra-color-7: #15446b;
+  --zakra-color-8: #0c2941;
+  --zakra-color-9: #040e16;
+  --source-brand: #B89B5E;
+  --source-surface: #191c23;
+  --source-body-size: 15px;
+  --source-body-font: "Lato";
+  --source-display-font: "Playfair Display";
+  --source-content-width: 1170px;
+  --source-hero-title: 48px;
+  --source-hero-title-mobile: 38px;
+  --source-hero-padding: 100px;
+  --source-white: #ffffff;
+}
+
+/* unassigned hexes by frequency — review */
+/* #b89b5e x37 */
+/* #ffffff x27 */
+/* #14151a x7 */
+/* #aeb4bd x5 */
+/* #000000 x3 */
+/* #1f2937 x3 */
+/* #191c23 x3 */
+/* #fafafa x3 */
+/* #1c1d24 x3 */
+/* #4ade80 x3 */
+/* #10b981 x2 */
+/* #02c549 x2 */
+/* #fffffc x2 */
+/* #b2b2b2 x2 */
+/* #1e7ba6 x2 */

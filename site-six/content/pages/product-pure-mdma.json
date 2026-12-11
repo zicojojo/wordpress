@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/pure-mdma",
+ "slug": "pure-mdma",
+ "template": "single-product",
+ "title": "Pure MDMA",
+ "meta_description": "",
+ "price_min": "11.99",
+ "price_max": "11.99",
+ "images": "media/pure-mdma-0.jpg, media/pure-mdma-1.jpg",
+ "collections": "mdma-for-sale-online"
+}

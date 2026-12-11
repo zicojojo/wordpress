@@ -1,0 +1,439 @@
+[
+  {
+    "width": 1440,
+    "path": "/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "hero": 1050,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/shop/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/product/10-pack-iget-bar-pro-10000-puffs/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 2,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/about/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/contact/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/cart/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/checkout/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/my-account/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/faqs/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "hero": 1050,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/shop/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/product/10-pack-iget-bar-pro-10000-puffs/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 2,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/about/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/contact/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/cart/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [
+      "http://localhost:8081/wp-content/uploads/2026/12/iget-moon-vape-5000-puff-peach-apple-ice-0-300x300.jpg"
+    ],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/checkout/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/my-account/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/faqs/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "hero": 1050,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/shop/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/product/10-pack-iget-bar-pro-10000-puffs/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 2,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/about/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/contact/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/cart/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/checkout/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/my-account/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/faqs/",
+    "status": 200,
+    "overflow": false,
+    "main": 1,
+    "h1": 1,
+    "broken": [],
+    "account": [
+      {
+        "c": "wc-block-customer-account__link",
+        "parent": "wp-block-woocommerce-customer-account "
+      }
+    ],
+    "errors": []
+  }
+]

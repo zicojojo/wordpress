@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/one-up-chocolate-bar-psilocybin",
+ "slug": "one-up-chocolate-bar-psilocybin",
+ "template": "single-product",
+ "title": "One Up Chocolate Bar Psilocybin",
+ "meta_description": "Buy One Up Chocolate Bar Psilocybin combines mushroom-inspired ingredients with a convenient chocolate edible format designed for smooth consumption.",
+ "price_min": "46.0",
+ "price_max": "46.0",
+ "images": "media/one-up-chocolate-bar-psilocybin-0.webp, media/one-up-chocolate-bar-psilocybin-1.webp",
+ "collections": "moon-chocolate-bar"
+}

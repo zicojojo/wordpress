@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/alluvi-glow-70mg",
+ "slug": "alluvi-glow-70mg",
+ "template": "single-product",
+ "title": "Alluvi GLOW 70mg Pen",
+ "meta_description": "Alluvi Glow 70mg is a premium peptide blend researched for skin rejuvenation, anti-aging, collagen support, and a brighter, healthier complexion.",
+ "price_min": "75.0",
+ "price_max": "100.0",
+ "images": "media/alluvi-glow-70mg-0.jpg",
+ "collections": "anniversary-sale, anti-aging-longevity"
+}

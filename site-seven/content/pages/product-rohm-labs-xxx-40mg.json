@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-xxx-40mg",
+ "slug": "rohm-labs-xxx-40mg",
+ "template": "single-product",
+ "title": "Rohm Labs XXX 40mg",
+ "meta_description": "Rohm Labs XXX 40mg is a research-grade blended oral compound examined for strength modelling and advanced performance studies.",
+ "price_min": "50.0",
+ "price_max": "50.0",
+ "images": "media/rohm-labs-xxx-40mg-0.jpg",
+ "collections": "orals, rohm-labs-orals"
+}

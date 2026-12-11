@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/sour-mango-pineapple-pulse-x",
+ "slug": "sour-mango-pineapple-pulse-x",
+ "template": "single-product",
+ "title": "Sour Mango Pineapple | Pulse X",
+ "meta_description": "Buy Sour Mango Pineapple online combines tropical mango and juicy pineapple with a noticeable sour finish. The mango brings a smooth, sweet fruit character,",
+ "price_min": "33.0",
+ "price_max": "33.0",
+ "images": "media/sour-mango-pineapple-pulse-x-0.png, media/sour-mango-pineapple-pulse-x-1.png",
+ "collections": "geek-bar-pulse-x"
+}

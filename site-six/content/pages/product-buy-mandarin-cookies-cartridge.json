@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/buy-mandarin-cookies-cartridge",
+ "slug": "buy-mandarin-cookies-cartridge",
+ "template": "single-product",
+ "title": "Buy Mandarin Cookies Cartridge",
+ "meta_description": "",
+ "price_min": "21.0",
+ "price_max": "21.0",
+ "images": "media/buy-mandarin-cookies-cartridge-0.jpeg",
+ "collections": "geek-bar-pulse-x, other-products, vape-disposables"
+}

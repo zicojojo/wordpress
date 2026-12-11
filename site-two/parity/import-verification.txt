@@ -1,0 +1,6 @@
+{
+    "verified": 2048,
+    "published": 2048,
+    "errors": []
+}
+Success: Every product price, stock status and attached image content matches the cleaned CSV.

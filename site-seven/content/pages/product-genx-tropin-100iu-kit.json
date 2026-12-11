@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/genx-tropin-100iu-kit",
+ "slug": "genx-tropin-100iu-kit",
+ "template": "single-product",
+ "title": "GenX Tropin 100IU Kit",
+ "meta_description": "GenX Tropin 100IU Kit is a high-purity research peptide studied for growth pathway response, cellular repair, metabolic support, and performance-based laboratory models.",
+ "price_min": "160.0",
+ "price_max": "160.0",
+ "images": "media/genx-tropin-100iu-kit-0.jpg",
+ "collections": "growth-hormone"
+}

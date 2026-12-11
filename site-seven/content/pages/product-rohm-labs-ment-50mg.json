@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/rohm-labs-ment-50mg",
+ "slug": "rohm-labs-ment-50mg",
+ "template": "single-product",
+ "title": "Rohm Labs Ment 50mg",
+ "meta_description": "Rohm Labs Ment 50mg is a research-grade injectable oil examined for rapid anabolic response and advanced bulking-phase research.",
+ "price_min": "70.0",
+ "price_max": "70.0",
+ "images": "media/rohm-labs-ment-50mg-0.jpg",
+ "collections": "injectable-oils, rohm-labs-injectables"
+}

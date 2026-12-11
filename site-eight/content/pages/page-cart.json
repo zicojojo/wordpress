@@ -1,0 +1,8 @@
+{
+ "kind": "page",
+ "path": "/cart",
+ "slug": "cart",
+ "template": "page-cart",
+ "title": "Cart",
+ "meta_description": ""
+}

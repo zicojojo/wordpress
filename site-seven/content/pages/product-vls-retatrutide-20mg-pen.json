@@ -1,0 +1,12 @@
+{
+ "kind": "product",
+ "path": "/product/vls-retatrutide-20mg-pen",
+ "slug": "vls-retatrutide-20mg-pen",
+ "template": "single-product",
+ "title": "VLS Retatrutide 20mg Pen",
+ "meta_description": "VLS Retatrutide 20mg Pen is a high-purity multi-pathway peptide researched for appetite control, metabolism support, and advanced weight-loss applications.",
+ "price_min": "120.0",
+ "price_max": "120.0",
+ "images": "media/vls-retatrutide-20mg-pen-0.jpg, media/vls-retatrutide-20mg-pen-1.jpg",
+ "collections": "fatloss-weight-management"
+}
